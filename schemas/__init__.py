@@ -1,1 +1,0 @@
-"""CarbonLens schema package placeholders."""
