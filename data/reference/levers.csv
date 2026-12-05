@@ -1,0 +1,4 @@
+name,field,reduction_pct,source_status
+gas_efficiency_5pct,natural_gas,5,"ASSUMPTION - illustrative scenario, not a documented measure"
+gas_efficiency_10pct,natural_gas,10,"ASSUMPTION - illustrative scenario, not a documented measure"
+gas_efficiency_20pct,natural_gas,20,"ASSUMPTION - illustrative scenario, not a documented measure"

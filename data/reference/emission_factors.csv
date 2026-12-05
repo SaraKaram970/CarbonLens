@@ -1,0 +1,4 @@
+name,value,unit,source_status
+natural_gas_co2,56.1,tCO2/TJ,IPCC default; verify on IPCC EFDB
+natural_gas_ncv,0.000036,TJ/m3,"ASSUMPTION ~36 MJ/m3, replace with documented value"
+grid_electricity_egypt,0.411,tCO2/MWh,ASSUMPTION from EBRD case studies; NOT an official CBAM value
