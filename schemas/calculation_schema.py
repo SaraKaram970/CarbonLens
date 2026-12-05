@@ -1,0 +1,1 @@
+"""Calculation data schema placeholder."""

@@ -1,0 +1,1 @@
+"""Data preview component placeholder."""
