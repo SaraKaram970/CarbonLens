@@ -1,0 +1,32 @@
+{
+  "_note": "Only documents listed here are indexed as trusted evidence. Factory/company documents (e.g. data/raw/*) are inputs, not evidence, and are deliberately excluded.",
+  "sources": [
+    {
+      "id": "iea-2021-heavy-industry-efficiency",
+      "path": "data/reference/Driving Energy Efficiency in Heavy Industries – Analysis - IEA.pdf",
+      "title": "Driving Energy Efficiency in Heavy Industries (global energy efficiency benchmarking in cement, iron & steel)",
+      "publisher": "International Energy Agency",
+      "published": "2021-03-17",
+      "licence": "CC BY 4.0 (stated on page 2 of the saved copy)",
+      "trust": "intergovernmental agency"
+    },
+    {
+      "id": "nature-2025-steel-decarbonization",
+      "path": "data/reference/s41586-025-09658-9.pdf",
+      "title": "Technological pathways for cost-effective steel decarbonization (Wu et al., Nature 647, 93-, 2025)",
+      "publisher": "Nature",
+      "published": "2025-11-06",
+      "licence": "VERIFY - check the article's licence statement before quoting at length",
+      "trust": "peer-reviewed"
+    },
+    {
+      "id": "itac-arc-list-v21.1",
+      "path": "data/training/arc_source/ARC_List_V21.1.pdf",
+      "title": "IAC Assessment Recommendation Codes (ARC), Version 21.1, January 2022",
+      "publisher": "Industrial Assessment Centers / Rutgers University (CAES)",
+      "published": "2022-01",
+      "licence": "publicly available; no licence stated on itac.university",
+      "trust": "U.S. DOE programme documentation"
+    }
+  ]
+}

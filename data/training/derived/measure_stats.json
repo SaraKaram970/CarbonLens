@@ -1,0 +1,2676 @@
+{
+ "2.7142": {
+  "recommended": 402,
+  "implemented": 203,
+  "implementation_rate": 0.505,
+  "electricity_fraction": {
+   "n": 399,
+   "median": 0.005348088735468806,
+   "p25": 0.0018412785675017672,
+   "p75": 0.020079869783901888
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 291,
+   "median": 1.71,
+   "p25": 0.90070921985816,
+   "p75": 3.1523341523342
+  }
+ },
+ "2.7135": {
+  "recommended": 97,
+  "implemented": 34,
+  "implementation_rate": 0.351,
+  "electricity_fraction": {
+   "n": 97,
+   "median": 0.002404176904176904,
+   "p25": 0.001014813279448942,
+   "p75": 0.008621146961813694
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 71,
+   "median": 0.98855359001041,
+   "p25": 0.55,
+   "p75": 1.85
+  }
+ },
+ "2.4236": {
+  "recommended": 252,
+  "implemented": 192,
+  "implementation_rate": 0.762,
+  "electricity_fraction": {
+   "n": 251,
+   "median": 0.010950846559337816,
+   "p25": 0.003705161823168368,
+   "p75": 0.023830921490121226
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 174,
+   "median": 0.21885363222322501,
+   "p25": 0.07890093142548875,
+   "p75": 0.4425
+  }
+ },
+ "2.2692": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7221": {
+  "recommended": 8,
+  "implemented": 5,
+  "implementation_rate": 0.625,
+  "electricity_fraction": {
+   "n": 7,
+   "median": 0.0033920437925703062,
+   "p25": 0.0019685677188085544,
+   "p75": 0.0165603321687174
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.3131": {
+  "recommended": 48,
+  "implemented": 19,
+  "implementation_rate": 0.396,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 20,
+   "median": 0.315427233264795,
+   "p25": 0.09530685613030801,
+   "p75": 0.72084862385321
+  }
+ },
+ "2.6218": {
+  "recommended": 53,
+  "implemented": 34,
+  "implementation_rate": 0.642,
+  "electricity_fraction": {
+   "n": 48,
+   "median": 0.004007096165302265,
+   "p25": 0.0010169788442877506,
+   "p75": 0.012345038356155087
+  },
+  "natural_gas_fraction": {
+   "n": 5,
+   "median": 0.11475249355536944,
+   "p25": 0.029635820426976836,
+   "p75": 0.35828593031671374
+  },
+  "payback_years": {
+   "n": 19,
+   "median": 0.62595131984916,
+   "p25": 0.23,
+   "p75": 2.0348837209302
+  }
+ },
+ "2.4223": {
+  "recommended": 3,
+  "implemented": 1,
+  "implementation_rate": 0.333,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4324": {
+  "recommended": 5,
+  "implemented": 2,
+  "implementation_rate": 0.4,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.010311458630064945,
+   "p25": 0.0016655713782640217,
+   "p75": 0.14645345861371045
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 5,
+   "median": 0.68,
+   "p25": 0.60931143794633,
+   "p75": 2.28151989693215
+  }
+ },
+ "2.7261": {
+  "recommended": 39,
+  "implemented": 18,
+  "implementation_rate": 0.462,
+  "electricity_fraction": {
+   "n": 13,
+   "median": 0.0012277442328533829,
+   "p25": 0.0009053031388101624,
+   "p75": 0.0044917499528759255
+  },
+  "natural_gas_fraction": {
+   "n": 30,
+   "median": 0.0076901838880199715,
+   "p25": 0.0038700797841445937,
+   "p75": 0.05265031508329155
+  },
+  "payback_years": {
+   "n": 31,
+   "median": 0.64338235294118,
+   "p25": 0.29,
+   "p75": 1.3424821002387
+  }
+ },
+ "2.7231": {
+  "recommended": 32,
+  "implemented": 11,
+  "implementation_rate": 0.344,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.004189504907150547,
+   "p25": 0.0010163249406848684,
+   "p75": 0.012056737588652482
+  },
+  "natural_gas_fraction": {
+   "n": 29,
+   "median": 0.09916081220764204,
+   "p25": 0.038483562057605766,
+   "p75": 0.2544979521502969
+  },
+  "payback_years": {
+   "n": 23,
+   "median": 1.0,
+   "p25": 0.36744966442953,
+   "p75": 1.7822423849644
+  }
+ },
+ "2.6212": {
+  "recommended": 19,
+  "implemented": 9,
+  "implementation_rate": 0.474,
+  "electricity_fraction": {
+   "n": 16,
+   "median": 0.008254238304442826,
+   "p25": 0.002428228182775435,
+   "p75": 0.02430387439475242
+  },
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.03333398571288776,
+   "p25": 0.009289617486338797,
+   "p75": 0.03333398571288776
+  },
+  "payback_years": {
+   "n": 8,
+   "median": 0.54304347826087,
+   "p25": 0.09880155426975674,
+   "p75": 1.335834700183925
+  }
+ },
+ "2.4224": {
+  "recommended": 33,
+  "implemented": 15,
+  "implementation_rate": 0.455,
+  "electricity_fraction": {
+   "n": 33,
+   "median": 0.011224614850618387,
+   "p25": 0.006245167173760164,
+   "p75": 0.029233609174013284
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 16,
+   "median": 0.445806916426515,
+   "p25": 0.17704506560182498,
+   "p75": 1.09891401701749
+  }
+ },
+ "2.4231": {
+  "recommended": 111,
+  "implemented": 53,
+  "implementation_rate": 0.477,
+  "electricity_fraction": {
+   "n": 111,
+   "median": 0.006076420435961361,
+   "p25": 0.0026920889743629792,
+   "p75": 0.011999502395663303
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 38,
+   "median": 0.144147682639435,
+   "p25": 0.020384646928566,
+   "p75": 0.8275
+  }
+ },
+ "2.4322": {
+  "recommended": 35,
+  "implemented": 12,
+  "implementation_rate": 0.343,
+  "electricity_fraction": {
+   "n": 24,
+   "median": 0.016384030138851445,
+   "p25": 0.008774715761708369,
+   "p75": 0.04646560249307846
+  },
+  "natural_gas_fraction": {
+   "n": 9,
+   "median": 0.12032260408341204,
+   "p25": 0.0413784147625689,
+   "p75": 0.45437657174986723
+  },
+  "payback_years": {
+   "n": 23,
+   "median": 0.84385843164469,
+   "p25": 0.18541300527241,
+   "p75": 2.5549310168625
+  }
+ },
+ "2.2437": {
+  "recommended": 68,
+  "implemented": 16,
+  "implementation_rate": 0.235,
+  "electricity_fraction": {
+   "n": 5,
+   "median": 0.021003946272763478,
+   "p25": 0.012031430422217897,
+   "p75": 0.2789736320775163
+  },
+  "natural_gas_fraction": {
+   "n": 57,
+   "median": 0.02936534034856955,
+   "p25": 0.012652726045453404,
+   "p75": 0.0826636598316969
+  },
+  "payback_years": {
+   "n": 51,
+   "median": 0.88233996558874,
+   "p25": 0.33732770317394,
+   "p75": 1.77
+  }
+ },
+ "2.7447": {
+  "recommended": 34,
+  "implemented": 14,
+  "implementation_rate": 0.412,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 33,
+   "median": 0.03443766346992153,
+   "p25": 0.007887015649067623,
+   "p75": 0.1533455756910143
+  },
+  "payback_years": {
+   "n": 29,
+   "median": 0.77599586135541,
+   "p25": 0.3425,
+   "p75": 1.64539829853055
+  }
+ },
+ "2.1311": {
+  "recommended": 22,
+  "implemented": 4,
+  "implementation_rate": 0.182,
+  "electricity_fraction": {
+   "n": 19,
+   "median": 0.05426628088812348,
+   "p25": 0.007161122329381648,
+   "p75": 0.0772229191399066
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 16,
+   "median": 1.2054311522751502,
+   "p25": 0.69605590387339,
+   "p75": 1.823558350691075
+  }
+ },
+ "2.7243": {
+  "recommended": 13,
+  "implemented": 2,
+  "implementation_rate": 0.154,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.00965899794069132,
+   "p25": 4.249442260703283e-05,
+   "p75": 0.03441724537037037
+  },
+  "natural_gas_fraction": {
+   "n": 9,
+   "median": 0.06856634016028496,
+   "p25": 0.019262992096213148,
+   "p75": 0.30305262690680923
+  },
+  "payback_years": {
+   "n": 12,
+   "median": 0.8871292326307401,
+   "p25": 0.4285512782838675,
+   "p75": 2.37197697040995
+  }
+ },
+ "2.4221": {
+  "recommended": 120,
+  "implemented": 59,
+  "implementation_rate": 0.492,
+  "electricity_fraction": {
+   "n": 118,
+   "median": 0.004101208727760325,
+   "p25": 0.0021637556884848996,
+   "p75": 0.00756677438064674
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 102,
+   "median": 0.369129345101885,
+   "p25": 0.1605180426462525,
+   "p75": 0.9293478260869601
+  }
+ },
+ "2.1123": {
+  "recommended": 7,
+  "implemented": 2,
+  "implementation_rate": 0.286,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 7,
+   "median": 0.037775709866452054,
+   "p25": 0.027149321266968326,
+   "p75": 0.05864242779651078
+  },
+  "payback_years": {
+   "n": 6,
+   "median": 0.6815138750975,
+   "p25": 0.07396340342058501,
+   "p75": 1.3477082145732497
+  }
+ },
+ "2.4151": {
+  "recommended": 18,
+  "implemented": 11,
+  "implementation_rate": 0.611,
+  "electricity_fraction": {
+   "n": 18,
+   "median": 0.005284602612940069,
+   "p25": 0.002911655666032051,
+   "p75": 0.014066778783833465
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 10,
+   "median": 1.17832982529995,
+   "p25": 0.15933743169398826,
+   "p75": 1.7766632032890999
+  }
+ },
+ "2.2511": {
+  "recommended": 84,
+  "implemented": 36,
+  "implementation_rate": 0.429,
+  "electricity_fraction": {
+   "n": 23,
+   "median": 0.009738094236769591,
+   "p25": 0.002258523946737578,
+   "p75": 0.030310354249414802
+  },
+  "natural_gas_fraction": {
+   "n": 56,
+   "median": 0.011484078567201588,
+   "p25": 0.003768475989502666,
+   "p75": 0.0447183017505114
+  },
+  "payback_years": {
+   "n": 65,
+   "median": 0.52926909932753,
+   "p25": 0.22351851851852,
+   "p75": 1.33786208366435
+  }
+ },
+ "2.7121": {
+  "recommended": 17,
+  "implemented": 8,
+  "implementation_rate": 0.471,
+  "electricity_fraction": {
+   "n": 17,
+   "median": 0.003963050318094968,
+   "p25": 0.0016552619563037683,
+   "p75": 0.01376079246168487
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 9,
+   "median": 1.2,
+   "p25": 0.3378497790868935,
+   "p75": 3.09501481021405
+  }
+ },
+ "2.3134": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2515": {
+  "recommended": 15,
+  "implemented": 4,
+  "implementation_rate": 0.267,
+  "electricity_fraction": {
+   "n": 6,
+   "median": 0.00426376467695351,
+   "p25": 0.0011127106758218003,
+   "p75": 0.012653409878773132
+  },
+  "natural_gas_fraction": {
+   "n": 8,
+   "median": 0.014876963612792535,
+   "p25": 0.006842464074822462,
+   "p75": 0.04279791488788316
+  },
+  "payback_years": {
+   "n": 12,
+   "median": 0.8221794608573301,
+   "p25": 0.11341054016980001,
+   "p75": 1.9669140188348502
+  }
+ },
+ "2.8114": {
+  "recommended": 23,
+  "implemented": 11,
+  "implementation_rate": 0.478,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 6,
+   "median": 0.2562887937589,
+   "p25": 0.031041319560146625,
+   "p75": 1.12954931444072
+  }
+ },
+ "2.7134": {
+  "recommended": 21,
+  "implemented": 9,
+  "implementation_rate": 0.429,
+  "electricity_fraction": {
+   "n": 21,
+   "median": 0.005924324098449709,
+   "p25": 0.002431781204238535,
+   "p75": 0.008546888906922878
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 13,
+   "median": 0.3265306122449,
+   "p25": 0.258516140538615,
+   "p75": 0.925
+  }
+ },
+ "2.5111": {
+  "recommended": 3,
+  "implemented": 2,
+  "implementation_rate": 0.667,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 1.5909090909091,
+   "p25": 0.12272727272727,
+   "p75": 2.0
+  }
+ },
+ "2.1133": {
+  "recommended": 10,
+  "implemented": 6,
+  "implementation_rate": 0.6,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 7,
+   "median": 0.0196232175403621,
+   "p25": 0.0029728352999139882,
+   "p75": 0.07327442082636733
+  },
+  "payback_years": {
+   "n": 7,
+   "median": 0.97465886939571,
+   "p25": 0.12,
+   "p75": 2.6981450252951
+  }
+ },
+ "2.4131": {
+  "recommended": 12,
+  "implemented": 1,
+  "implementation_rate": 0.083,
+  "electricity_fraction": {
+   "n": 12,
+   "median": 0.0062103896135020705,
+   "p25": 0.0034975652766794,
+   "p75": 0.02560385773888418
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 10,
+   "median": 0.88994582103391,
+   "p25": 0.26883458371452745,
+   "p75": 1.2718429890848
+  }
+ },
+ "2.1116": {
+  "recommended": 10,
+  "implemented": 1,
+  "implementation_rate": 0.1,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 8,
+   "median": 0.0403285675367963,
+   "p25": 0.008179761082511294,
+   "p75": 0.17012136779633022
+  },
+  "payback_years": {
+   "n": 5,
+   "median": 2.2897785246984,
+   "p25": 0.09323377502681851,
+   "p75": 2.6132763881206
+  }
+ },
+ "2.5194": {
+  "recommended": 7,
+  "implemented": 3,
+  "implementation_rate": 0.429,
+  "electricity_fraction": {
+   "n": 6,
+   "median": 0.02257733125050603,
+   "p25": 0.0062650172679706165,
+   "p75": 0.06316324871283947
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 5,
+   "median": 2.66,
+   "p25": 0.378350536118245,
+   "p75": 5.6334681634151496
+  }
+ },
+ "2.4111": {
+  "recommended": 123,
+  "implemented": 64,
+  "implementation_rate": 0.52,
+  "electricity_fraction": {
+   "n": 121,
+   "median": 0.0035661168492792735,
+   "p25": 0.0020137031689432556,
+   "p75": 0.007772844275947236
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 60,
+   "median": 0.67928800455751,
+   "p25": 0.3180370985603575,
+   "p75": 1.351913988657825
+  }
+ },
+ "2.2622": {
+  "recommended": 4,
+  "implemented": 1,
+  "implementation_rate": 0.25,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.007483336884073409,
+   "p25": 0.007469824514829072,
+   "p75": 0.16211836403033586
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4146": {
+  "recommended": 91,
+  "implemented": 14,
+  "implementation_rate": 0.154,
+  "electricity_fraction": {
+   "n": 90,
+   "median": 0.011204237281577318,
+   "p25": 0.004556004943143663,
+   "p75": 0.03236124193550206
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 54,
+   "median": 1.85,
+   "p25": 1.1188813960294999,
+   "p75": 3.0768525519848753
+  }
+ },
+ "2.3312": {
+  "recommended": 3,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.13657267683658805,
+   "p25": 0.008130014098282245,
+   "p75": 0.18071132336639162
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 2.2066062396035,
+   "p25": 1.7012687427912,
+   "p75": 3.4260263804031
+  }
+ },
+ "2.4312": {
+  "recommended": 18,
+  "implemented": 4,
+  "implementation_rate": 0.222,
+  "electricity_fraction": {
+   "n": 18,
+   "median": 0.013725374666436542,
+   "p25": 0.005529240352976765,
+   "p75": 0.03724700220209731
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 9,
+   "median": 0.44967578235128,
+   "p25": 0.10689613111409449,
+   "p75": 0.74741886695988
+  }
+ },
+ "2.3212": {
+  "recommended": 64,
+  "implemented": 22,
+  "implementation_rate": 0.344,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 45,
+   "median": 1.6421052631579,
+   "p25": 1.077091218474975,
+   "p75": 2.4276135389757503
+  }
+ },
+ "2.4133": {
+  "recommended": 128,
+  "implemented": 75,
+  "implementation_rate": 0.586,
+  "electricity_fraction": {
+   "n": 127,
+   "median": 0.00835039962388636,
+   "p25": 0.0022294560147149527,
+   "p75": 0.02187001744320737
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 118,
+   "median": 1.9272679421798,
+   "p25": 1.195229355697425,
+   "p75": 2.9229152065146
+  }
+ },
+ "2.7229": {
+  "recommended": 3,
+  "implemented": 1,
+  "implementation_rate": 0.333,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 0.38487972508591,
+   "p25": 0.023371766905578,
+   "p75": 2.6315789473684
+  }
+ },
+ "2.7111": {
+  "recommended": 32,
+  "implemented": 16,
+  "implementation_rate": 0.5,
+  "electricity_fraction": {
+   "n": 32,
+   "median": 0.010586654156771853,
+   "p25": 0.0033458004264818224,
+   "p75": 0.02170272422330892
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 22,
+   "median": 0.207831690215495,
+   "p25": 0.05316855710425275,
+   "p75": 0.43033148524129
+  }
+ },
+ "2.2312": {
+  "recommended": 5,
+  "implemented": 1,
+  "implementation_rate": 0.2,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 5,
+   "median": 0.04471999186909239,
+   "p25": 0.022136337247016722,
+   "p75": 0.11008923813917988
+  },
+  "payback_years": {
+   "n": 4,
+   "median": 0.17675846601752498,
+   "p25": 0.143935698447895,
+   "p75": 2.103379233008763
+  }
+ },
+ "2.6232": {
+  "recommended": 15,
+  "implemented": 9,
+  "implementation_rate": 0.6,
+  "electricity_fraction": {
+   "n": 10,
+   "median": 0.006024100654053486,
+   "p25": 0.0032519853249590785,
+   "p75": 0.012215177742040492
+  },
+  "natural_gas_fraction": {
+   "n": 5,
+   "median": 0.038532391771568926,
+   "p25": 0.0201348207315575,
+   "p75": 0.17572730266629377
+  },
+  "payback_years": {
+   "n": 11,
+   "median": 0.4828090709583,
+   "p25": 0.28559322033898,
+   "p75": 0.91810503121557
+  }
+ },
+ "2.1233": {
+  "recommended": 52,
+  "implemented": 31,
+  "implementation_rate": 0.596,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 50,
+   "median": 0.02049733745445952,
+   "p25": 0.011729848833294046,
+   "p75": 0.05262832382609949
+  },
+  "payback_years": {
+   "n": 41,
+   "median": 0.33818058843422,
+   "p25": 0.133228467375975,
+   "p75": 0.6618868950516601
+  }
+ },
+ "2.8122": {
+  "recommended": 2,
+  "implemented": 2,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2414": {
+  "recommended": 62,
+  "implemented": 10,
+  "implementation_rate": 0.161,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 59,
+   "median": 0.04324368679098201,
+   "p25": 0.0218488785897542,
+   "p75": 0.13672580172584897
+  },
+  "payback_years": {
+   "n": 47,
+   "median": 1.2896825396825,
+   "p25": 0.74666666666667,
+   "p75": 2.2640255251263
+  }
+ },
+ "2.6221": {
+  "recommended": 7,
+  "implemented": 4,
+  "implementation_rate": 0.571,
+  "electricity_fraction": {
+   "n": 4,
+   "median": 0.01080026433051749,
+   "p25": 0.005973045770670223,
+   "p75": 0.014934095971191845
+  },
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.02458172458172458,
+   "p25": 0.015073560513423928,
+   "p75": 0.3829564306295294
+  },
+  "payback_years": {
+   "n": 4,
+   "median": 0.32522727272727503,
+   "p25": 0.076380759651309,
+   "p75": 0.829966634890375
+  }
+ },
+ "2.1122": {
+  "recommended": 4,
+  "implemented": 2,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 4,
+   "median": 0.00809976185669869,
+   "p25": 0.002174720681483713,
+   "p75": 0.06470320065540869
+  },
+  "payback_years": {
+   "n": 3,
+   "median": 2.119981493857,
+   "p25": 0.14209591474245,
+   "p75": 5.075
+  }
+ },
+ "2.8121": {
+  "recommended": 13,
+  "implemented": 8,
+  "implementation_rate": 0.615,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 7,
+   "median": 0.29569647893731,
+   "p25": 0.052977325704598,
+   "p75": 0.46641791044776
+  }
+ },
+ "2.7145": {
+  "recommended": 11,
+  "implemented": 2,
+  "implementation_rate": 0.182,
+  "electricity_fraction": {
+   "n": 11,
+   "median": 0.003152585410469986,
+   "p25": 0.0016378159248923165,
+   "p75": 0.0080085815058221
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 8,
+   "median": 2.6512586417243,
+   "p25": 1.815412303484425,
+   "p75": 6.949445998880799
+  }
+ },
+ "2.7124": {
+  "recommended": 28,
+  "implemented": 17,
+  "implementation_rate": 0.607,
+  "electricity_fraction": {
+   "n": 28,
+   "median": 0.0021488689615829634,
+   "p25": 0.0012461437117454296,
+   "p75": 0.0038658514518686285
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 8,
+   "median": 0.138701923076925,
+   "p25": 0.06849088155486825,
+   "p75": 1.323184096896975
+  }
+ },
+ "2.1131": {
+  "recommended": 9,
+  "implemented": 4,
+  "implementation_rate": 0.444,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 9,
+   "median": 0.0025083208721238723,
+   "p25": 0.0008990662233592404,
+   "p75": 0.05618733631172833
+  },
+  "payback_years": {
+   "n": 8,
+   "median": 1.5229185520362,
+   "p25": 0.199827586206895,
+   "p75": 3.3399891021769497
+  }
+ },
+ "2.7144": {
+  "recommended": 5,
+  "implemented": 4,
+  "implementation_rate": 0.8,
+  "electricity_fraction": {
+   "n": 5,
+   "median": 0.00506394372287173,
+   "p25": 0.0016455330747883862,
+   "p75": 0.010717765401926165
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 4,
+   "median": 1.9483141271873499,
+   "p25": 0.8191871851220625,
+   "p75": 4.078296784510401
+  }
+ },
+ "2.4234": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4239": {
+  "recommended": 43,
+  "implemented": 20,
+  "implementation_rate": 0.465,
+  "electricity_fraction": {
+   "n": 41,
+   "median": 0.008394672859730693,
+   "p25": 0.003036664106045076,
+   "p75": 0.013837095323876343
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 31,
+   "median": 0.44,
+   "p25": 0.13,
+   "p75": 0.99435028248588
+  }
+ },
+ "2.4314": {
+  "recommended": 27,
+  "implemented": 11,
+  "implementation_rate": 0.407,
+  "electricity_fraction": {
+   "n": 27,
+   "median": 0.004327699192178979,
+   "p25": 0.0027662131592930605,
+   "p75": 0.007332633316125359
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 15,
+   "median": 0.42771599657827,
+   "p25": 0.17211703958692,
+   "p75": 0.76119402985075
+  }
+ },
+ "2.7232": {
+  "recommended": 10,
+  "implemented": 3,
+  "implementation_rate": 0.3,
+  "electricity_fraction": {
+   "n": 10,
+   "median": 0.014935563061054657,
+   "p25": 0.0033038128203547058,
+   "p75": 0.037244243118035175
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 4,
+   "median": 2.4113722397476502,
+   "p25": 0.8896021657721275,
+   "p75": 3.53700813241985
+  }
+ },
+ "2.7491": {
+  "recommended": 8,
+  "implemented": 4,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 7,
+   "median": 0.03050191425806723,
+   "p25": 0.026466864898283628,
+   "p75": 0.048856309487258213
+  },
+  "payback_years": {
+   "n": 7,
+   "median": 2.15,
+   "p25": 1.1023622047244,
+   "p75": 2.66
+  }
+ },
+ "2.2311": {
+  "recommended": 2,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1113": {
+  "recommended": 9,
+  "implemented": 6,
+  "implementation_rate": 0.667,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 8,
+   "median": 0.04810135345665559,
+   "p25": 0.009633998114587641,
+   "p75": 0.07294777185131517
+  },
+  "payback_years": {
+   "n": 7,
+   "median": 0.25031289111389,
+   "p25": 0.03,
+   "p75": 0.43455588388667
+  }
+ },
+ "2.1121": {
+  "recommended": 5,
+  "implemented": 2,
+  "implementation_rate": 0.4,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.062107904642409034,
+   "p25": 0.05347909587826858,
+   "p75": 0.0820272264755849
+  },
+  "payback_years": {
+   "n": 3,
+   "median": 0.54915254237288,
+   "p25": 0.19,
+   "p75": 1.157437567861
+  }
+ },
+ "2.2426": {
+  "recommended": 6,
+  "implemented": 2,
+  "implementation_rate": 0.333,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 4,
+   "median": 0.0958828960837755,
+   "p25": 0.018063563110839148,
+   "p75": 0.19024926937706046
+  },
+  "payback_years": {
+   "n": 5,
+   "median": 0.75,
+   "p25": 0.289634636753265,
+   "p75": 1.95
+  }
+ },
+ "2.3415": {
+  "recommended": 5,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.23382191199466773,
+   "p25": 0.18259605136949802,
+   "p75": 0.7674833123178055
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 4,
+   "median": 4.33514241828375,
+   "p25": 1.5912982889523,
+   "p75": 15.421463158224675
+  }
+ },
+ "2.8113": {
+  "recommended": 10,
+  "implemented": 4,
+  "implementation_rate": 0.4,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 7,
+   "median": 0.12861736334405,
+   "p25": 0.01,
+   "p75": 0.29749509133099
+  }
+ },
+ "2.1332": {
+  "recommended": 7,
+  "implemented": 3,
+  "implementation_rate": 0.429,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 6,
+   "median": 3.0063720476726,
+   "p25": 0.7703847894121612,
+   "p75": 6.1975013765790745
+  }
+ },
+ "2.3191": {
+  "recommended": 13,
+  "implemented": 6,
+  "implementation_rate": 0.462,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 11,
+   "median": 0.16860247283627,
+   "p25": 0.12589701624072,
+   "p75": 0.86613832229007
+  }
+ },
+ "2.7313": {
+  "recommended": 8,
+  "implemented": 3,
+  "implementation_rate": 0.375,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 7,
+   "median": 0.1476919781514405,
+   "p25": 0.008604774192155296,
+   "p75": 0.40142465753424655
+  },
+  "payback_years": {
+   "n": 5,
+   "median": 2.3300970873786,
+   "p25": 1.5827778667342,
+   "p75": 3.72602862814755
+  }
+ },
+ "2.7122": {
+  "recommended": 7,
+  "implemented": 5,
+  "implementation_rate": 0.714,
+  "electricity_fraction": {
+   "n": 7,
+   "median": 0.0073090242411896515,
+   "p25": 0.0017213321241434905,
+   "p75": 0.021117643372285857
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 6,
+   "median": 0.071136083262472,
+   "p25": 0.0341326477257275,
+   "p75": 0.93862858695501
+  }
+ },
+ "2.2443": {
+  "recommended": 12,
+  "implemented": 4,
+  "implementation_rate": 0.333,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 11,
+   "median": 0.1050005648228339,
+   "p25": 0.03652286171217172,
+   "p75": 0.22009625542904096
+  },
+  "payback_years": {
+   "n": 12,
+   "median": 1.5859874115223,
+   "p25": 0.6215223752129525,
+   "p75": 3.0940066971484748
+  }
+ },
+ "2.4323": {
+  "recommended": 8,
+  "implemented": 3,
+  "implementation_rate": 0.375,
+  "electricity_fraction": {
+   "n": 7,
+   "median": 0.008686860979703953,
+   "p25": 0.0031659171779711004,
+   "p75": 0.024789746462208488
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 4,
+   "median": 2.24556962025315,
+   "p25": 1.02987626859447,
+   "p75": 6.605284810126575
+  }
+ },
+ "2.2531": {
+  "recommended": 9,
+  "implemented": 6,
+  "implementation_rate": 0.667,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 6,
+   "median": 0.031668782139103485,
+   "p25": 0.005722548506996235,
+   "p75": 0.1945468556261918
+  },
+  "payback_years": {
+   "n": 8,
+   "median": 0.35287350485118996,
+   "p25": 0.1442911071290925,
+   "p75": 1.10959144648647
+  }
+ },
+ "2.6231": {
+  "recommended": 13,
+  "implemented": 4,
+  "implementation_rate": 0.308,
+  "electricity_fraction": {
+   "n": 11,
+   "median": 0.002671432476671644,
+   "p25": 0.0010827751122476277,
+   "p75": 0.004501333333333334
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 5,
+   "median": 0.46596474530565,
+   "p25": 0.30500000000000005,
+   "p75": 2.547085745053165
+  }
+ },
+ "2.5123": {
+  "recommended": 4,
+  "implemented": 1,
+  "implementation_rate": 0.25,
+  "electricity_fraction": {
+   "n": 4,
+   "median": 0.0022255293710475945,
+   "p25": 0.0003637739233975346,
+   "p75": 0.12708088410755386
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1222": {
+  "recommended": 3,
+  "implemented": 2,
+  "implementation_rate": 0.667,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.004305987194368518,
+   "p25": 0.0007089588587385944,
+   "p75": 0.00814189443094421
+  },
+  "payback_years": {
+   "n": 3,
+   "median": 1.5754923413567,
+   "p25": 0.36979969183359,
+   "p75": 6.3775510204082
+  }
+ },
+ "2.2136": {
+  "recommended": 27,
+  "implemented": 14,
+  "implementation_rate": 0.519,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 24,
+   "median": 0.006680526728481446,
+   "p25": 0.0022065478230997174,
+   "p75": 0.02272235572974591
+  },
+  "payback_years": {
+   "n": 23,
+   "median": 1.3586666666667,
+   "p25": 0.51475279106858,
+   "p75": 1.9647002797786
+  }
+ },
+ "2.1321": {
+  "recommended": 4,
+  "implemented": 1,
+  "implementation_rate": 0.25,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 4,
+   "median": 0.1094470109958029,
+   "p25": 0.04835974441658571,
+   "p75": 0.19577012342938344
+  },
+  "payback_years": null
+ },
+ "2.7314": {
+  "recommended": 9,
+  "implemented": 5,
+  "implementation_rate": 0.556,
+  "electricity_fraction": {
+   "n": 5,
+   "median": 0.010448179271708683,
+   "p25": 0.0016883333333333334,
+   "p75": 0.027500489644218307
+  },
+  "natural_gas_fraction": {
+   "n": 4,
+   "median": 0.085023780405731,
+   "p25": 0.06298106945325585,
+   "p75": 0.11582515154568468
+  },
+  "payback_years": {
+   "n": 6,
+   "median": 0.961712328767125,
+   "p25": 0.395,
+   "p75": 1.691688804931975
+  }
+ },
+ "2.1392": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4112": {
+  "recommended": 3,
+  "implemented": 2,
+  "implementation_rate": 0.667,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2492": {
+  "recommended": 3,
+  "implemented": 2,
+  "implementation_rate": 0.667,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.11622020670744569,
+   "p25": 0.04829773365423185,
+   "p75": 0.14751392613988035
+  },
+  "payback_years": null
+ },
+ "2.2441": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1135": {
+  "recommended": 10,
+  "implemented": 8,
+  "implementation_rate": 0.8,
+  "electricity_fraction": {
+   "n": 5,
+   "median": 0.010611089870587282,
+   "p25": 0.005455620013747646,
+   "p75": 0.08718491053827734
+  },
+  "natural_gas_fraction": {
+   "n": 5,
+   "median": 0.0688332368268674,
+   "p25": 0.0367973865682214,
+   "p75": 0.2282947910938031
+  },
+  "payback_years": {
+   "n": 8,
+   "median": 0.23841726618705,
+   "p25": 0.049697932957095,
+   "p75": 1.2821884272997024
+  }
+ },
+ "2.7496": {
+  "recommended": 6,
+  "implemented": 4,
+  "implementation_rate": 0.667,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 6,
+   "median": 0.03497647855769727,
+   "p25": 0.014791897810728408,
+   "p75": 0.1045517293068815
+  },
+  "payback_years": {
+   "n": 5,
+   "median": 0.15789473684211,
+   "p25": 0.08,
+   "p75": 0.5753520557373151
+  }
+ },
+ "2.4321": {
+  "recommended": 4,
+  "implemented": 2,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.11081696730899464,
+   "p25": 0.10976337243984888,
+   "p75": 0.35705089691871944
+  },
+  "payback_years": {
+   "n": 3,
+   "median": 3.7654382970178,
+   "p25": 1.44,
+   "p75": 4.33
+  }
+ },
+ "2.4226": {
+  "recommended": 21,
+  "implemented": 10,
+  "implementation_rate": 0.476,
+  "electricity_fraction": {
+   "n": 21,
+   "median": 0.03188784376896408,
+   "p25": 0.009271408756408583,
+   "p75": 0.06787454049666686
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 14,
+   "median": 1.2625430653367502,
+   "p25": 0.765,
+   "p75": 2.3346731236296248
+  }
+ },
+ "2.2491": {
+  "recommended": 4,
+  "implemented": 1,
+  "implementation_rate": 0.25,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.08089699255999162,
+   "p25": 0.015555850326190505,
+   "p75": 0.10710893365995101
+  },
+  "payback_years": {
+   "n": 3,
+   "median": 2.7378507871321,
+   "p25": 2.4253530236068,
+   "p75": 4.1797283176594
+  }
+ },
+ "2.7224": {
+  "recommended": 10,
+  "implemented": 5,
+  "implementation_rate": 0.5,
+  "electricity_fraction": {
+   "n": 4,
+   "median": 0.06191287880057594,
+   "p25": 0.010877036469404527,
+   "p75": 0.11275957998842076
+  },
+  "natural_gas_fraction": {
+   "n": 7,
+   "median": 0.0806979280261723,
+   "p25": 0.012448132780082987,
+   "p75": 0.15676795580110497
+  },
+  "payback_years": null
+ },
+ "2.2211": {
+  "recommended": 5,
+  "implemented": 3,
+  "implementation_rate": 0.6,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.004510361641609102,
+   "p25": 0.0028618638299379804,
+   "p75": 0.059030837004405284
+  },
+  "payback_years": null
+ },
+ "2.7444": {
+  "recommended": 5,
+  "implemented": 2,
+  "implementation_rate": 0.4,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 5,
+   "median": 0.016774913336255328,
+   "p25": 0.0029139707742303414,
+   "p75": 0.17697133106265905
+  },
+  "payback_years": {
+   "n": 5,
+   "median": 1.0714285714286,
+   "p25": 0.201781858223575,
+   "p75": 1.8577833500501502
+  }
+ },
+ "2.6242": {
+  "recommended": 5,
+  "implemented": 2,
+  "implementation_rate": 0.4,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.0840458562216384,
+   "p25": 0.039179808081795706,
+   "p75": 0.10779517286366601
+  },
+  "payback_years": {
+   "n": 3,
+   "median": 0.94771241830065,
+   "p25": 0.03,
+   "p75": 1.260569938536
+  }
+ },
+ "2.1125": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7133": {
+  "recommended": 3,
+  "implemented": 1,
+  "implementation_rate": 0.333,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.010544810196414704,
+   "p25": 0.0006543409567857139,
+   "p75": 0.012252667446281914
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7312": {
+  "recommended": 5,
+  "implemented": 2,
+  "implementation_rate": 0.4,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 5,
+   "median": 0.036578581363004174,
+   "p25": 0.0016917974036866888,
+   "p75": 0.2003909527681756
+  },
+  "payback_years": null
+ },
+ "2.7211": {
+  "recommended": 4,
+  "implemented": 3,
+  "implementation_rate": 0.75,
+  "electricity_fraction": {
+   "n": 4,
+   "median": 0.0020589195048597965,
+   "p25": 0.0012329620048712542,
+   "p75": 0.0061450609717747465
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2444": {
+  "recommended": 4,
+  "implemented": 2,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.04712445211847523,
+   "p25": 0.018329127374153275,
+   "p75": 0.46389987234969954
+  },
+  "payback_years": {
+   "n": 4,
+   "median": 1.41522498035526,
+   "p25": 0.4895254190970975,
+   "p75": 2.851787797818375
+  }
+ },
+ "2.7441": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7492": {
+  "recommended": 7,
+  "implemented": 3,
+  "implementation_rate": 0.429,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 6,
+   "median": 0.030619512777729216,
+   "p25": 0.01133280328919531,
+   "p75": 0.08830055872255152
+  },
+  "payback_years": {
+   "n": 7,
+   "median": 0.88943146145797,
+   "p25": 0.33333333333333,
+   "p75": 2.9413194444444
+  }
+ },
+ "2.2121": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7132": {
+  "recommended": 3,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.003597561869754574,
+   "p25": 0.0010696271585333113,
+   "p75": 0.015114042319318495
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 2.74,
+   "p25": 1.2651821862348,
+   "p75": 3.590830449827
+  }
+ },
+ "2.2623": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1331": {
+  "recommended": 8,
+  "implemented": 1,
+  "implementation_rate": 0.125,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.8273381294964028,
+   "p25": 0.012375352967656567,
+   "p75": 1.0
+  },
+  "payback_years": {
+   "n": 7,
+   "median": 2.0890522199364,
+   "p25": 1.0821643286573,
+   "p75": 2.5973014038414
+  }
+ },
+ "2.2449": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2514": {
+  "recommended": 34,
+  "implemented": 14,
+  "implementation_rate": 0.412,
+  "electricity_fraction": {
+   "n": 12,
+   "median": 0.025348048520664183,
+   "p25": 0.011901577022574255,
+   "p75": 0.037771533743374025
+  },
+  "natural_gas_fraction": {
+   "n": 19,
+   "median": 0.03442244018242019,
+   "p25": 0.0071614351373499125,
+   "p75": 0.04128976678358255
+  },
+  "payback_years": {
+   "n": 26,
+   "median": 0.47738049468153,
+   "p25": 0.16880635900731,
+   "p75": 1.67432150313155
+  }
+ },
+ "2.2422": {
+  "recommended": 6,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 6,
+   "median": 0.06316884782334754,
+   "p25": 0.017360023765839887,
+   "p75": 0.13606673331581134
+  },
+  "payback_years": {
+   "n": 6,
+   "median": 1.40087915572065,
+   "p25": 0.7317652871712875,
+   "p75": 2.6837424535561
+  }
+ },
+ "2.2442": {
+  "recommended": 14,
+  "implemented": 1,
+  "implementation_rate": 0.071,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 14,
+   "median": 0.03291912635224151,
+   "p25": 0.017410596522903964,
+   "p75": 0.12226778737310268
+  },
+  "payback_years": {
+   "n": 11,
+   "median": 1.042471042471,
+   "p25": 0.25743016759777,
+   "p75": 1.66
+  }
+ },
+ "2.2113": {
+  "recommended": 10,
+  "implemented": 8,
+  "implementation_rate": 0.8,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 5,
+   "median": 0.02753578985493433,
+   "p25": 0.011803533817346407,
+   "p75": 0.0426301080352053
+  },
+  "payback_years": {
+   "n": 8,
+   "median": 0.61625745950554,
+   "p25": 0.024559835545982747,
+   "p75": 1.301020408163275
+  }
+ },
+ "2.7442": {
+  "recommended": 4,
+  "implemented": 4,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.002952029520295203,
+   "p25": 0.0012562096728144807,
+   "p75": 0.24785367674505412
+  },
+  "payback_years": null
+ },
+ "2.8124": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.8117": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.6121": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7123": {
+  "recommended": 4,
+  "implemented": 2,
+  "implementation_rate": 0.5,
+  "electricity_fraction": {
+   "n": 4,
+   "median": 0.007790866243935289,
+   "p25": 0.007399927291616988,
+   "p75": 0.021291683411771303
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2523": {
+  "recommended": 2,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2693": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.3412": {
+  "recommended": 5,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": {
+   "n": 5,
+   "median": 0.021928328391557107,
+   "p25": 0.0121892084410992,
+   "p75": 0.052326778844910944
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7226": {
+  "recommended": 3,
+  "implemented": 1,
+  "implementation_rate": 0.333,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 2.0434227330779,
+   "p25": 1.3192612137203,
+   "p75": 2.9047415634344
+  }
+ },
+ "2.2424": {
+  "recommended": 6,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.07173350625146763,
+   "p25": 0.035318430942181914,
+   "p75": 0.11483091613633487
+  },
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.13330024972786067,
+   "p25": 0.0013734581867157847,
+   "p75": 0.29516198704103674
+  },
+  "payback_years": {
+   "n": 3,
+   "median": 1.3141620284477,
+   "p25": 0.59466704921413,
+   "p75": 6.201165819174
+  }
+ },
+ "2.1221": {
+  "recommended": 4,
+  "implemented": 1,
+  "implementation_rate": 0.25,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.1303298649546159,
+   "p25": 0.01281840537710401,
+   "p75": 0.5529398160479279
+  },
+  "payback_years": null
+ },
+ "2.2614": {
+  "recommended": 6,
+  "implemented": 1,
+  "implementation_rate": 0.167,
+  "electricity_fraction": {
+   "n": 6,
+   "median": 0.03476366544284377,
+   "p25": 0.01004766528463662,
+   "p75": 0.05070109445250123
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 6,
+   "median": 1.7732466225927,
+   "p25": 1.359322033898325,
+   "p75": 3.953073198225875
+  }
+ },
+ "2.2135": {
+  "recommended": 6,
+  "implemented": 6,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 4,
+   "median": 0.013289628389211529,
+   "p25": 0.0021484281504533086,
+   "p75": 0.05577481421259199
+  },
+  "payback_years": {
+   "n": 5,
+   "median": 0.21194605009634,
+   "p25": 0.1132501213904205,
+   "p75": 0.422068062827225
+  }
+ },
+ "2.1224": {
+  "recommended": 4,
+  "implemented": 2,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 4,
+   "median": 0.14920393958051095,
+   "p25": 0.050147160731297116,
+   "p75": 0.31771862008274443
+  },
+  "payback_years": {
+   "n": 3,
+   "median": 1.58,
+   "p25": 0.089182916354466,
+   "p75": 1.61
+  }
+ },
+ "2.2612": {
+  "recommended": 2,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7241": {
+  "recommended": 11,
+  "implemented": 1,
+  "implementation_rate": 0.091,
+  "electricity_fraction": {
+   "n": 10,
+   "median": 0.0060849813232434664,
+   "p25": 0.0016125943406999181,
+   "p75": 0.015322191153462096
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 5,
+   "median": 0.95419847328244,
+   "p25": 0.523269623577475,
+   "p75": 6.72203187250995
+  }
+ },
+ "2.2611": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4222": {
+  "recommended": 2,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1213": {
+  "recommended": 5,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 5,
+   "median": 0.020113796936095742,
+   "p25": 0.0013635248460193916,
+   "p75": 0.02262415282281808
+  },
+  "payback_years": {
+   "n": 5,
+   "median": 3.3204205866076,
+   "p25": 1.23370435955812,
+   "p75": 4.19031151514545
+  }
+ },
+ "2.8123": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.3137": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4157": {
+  "recommended": 4,
+  "implemented": 4,
+  "implementation_rate": 1.0,
+  "electricity_fraction": {
+   "n": 4,
+   "median": 0.0194238361601102,
+   "p25": 0.00689669131501864,
+   "p75": 0.024384519765631347
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 0.19201331114809,
+   "p25": 0.08,
+   "p75": 0.57373375168086
+  }
+ },
+ "2.7233": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4311": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1232": {
+  "recommended": 3,
+  "implemented": 2,
+  "implementation_rate": 0.667,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 2.0100502512563,
+   "p25": 1.21,
+   "p75": 3.2064128256513
+  }
+ },
+ "2.1115": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.6241": {
+  "recommended": 4,
+  "implemented": 4,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 0.31055900621118,
+   "p25": 0.25,
+   "p75": 0.45
+  }
+ },
+ "2.2123": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.3192": {
+  "recommended": 3,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 3.323754789272,
+   "p25": 2.93,
+   "p75": 12.934615466379
+  }
+ },
+ "2.7494": {
+  "recommended": 4,
+  "implemented": 2,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 4,
+   "median": 0.022812697923468257,
+   "p25": 0.005222112975127761,
+   "p75": 0.06846301589272387
+  },
+  "payback_years": {
+   "n": 4,
+   "median": 1.6621247184108,
+   "p25": 0.7175097276264499,
+   "p75": 4.703552631578949
+  }
+ },
+ "2.1117": {
+  "recommended": 2,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1242": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2223": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.6124": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2522": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.8227": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2425": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.5114": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2524": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7493": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1114": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1335": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4238": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4235": {
+  "recommended": 4,
+  "implemented": 2,
+  "implementation_rate": 0.5,
+  "electricity_fraction": {
+   "n": 4,
+   "median": 0.0029938647457210398,
+   "p25": 0.001618202340461112,
+   "p75": 0.06163389886400239
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.3311": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7291": {
+  "recommended": 4,
+  "implemented": 1,
+  "implementation_rate": 0.25,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.0051631313011879145,
+   "p25": 0.0018290836412088911,
+   "p75": 0.038649230827884636
+  },
+  "payback_years": {
+   "n": 4,
+   "median": 0.0183832976445395,
+   "p25": 0.005952871335110275,
+   "p75": 0.0314441240697945
+  }
+ },
+ "2.2191": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.9114": {
+  "recommended": 2,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4113": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.5195": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4225": {
+  "recommended": 4,
+  "implemented": 1,
+  "implementation_rate": 0.25,
+  "electricity_fraction": {
+   "n": 4,
+   "median": 0.008208199786324786,
+   "p25": 0.004769617530270656,
+   "p75": 0.02061558577778682
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.3511": {
+  "recommended": 3,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.3132": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2111": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7244": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.6222": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.8112": {
+  "recommended": 2,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7316": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4134": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2212": {
+  "recommended": 3,
+  "implemented": 3,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7446": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.5112": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.6122": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.6214": {
+  "recommended": 3,
+  "implemented": 3,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 3,
+   "median": 0.002624776297474647,
+   "p25": 0.0016452175042483412,
+   "p75": 0.0033210332103321034
+  },
+  "payback_years": null
+ },
+ "2.8211": {
+  "recommended": 2,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7245": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2447": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2628": {
+  "recommended": 3,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.011691811522903684,
+   "p25": 0.0018806223823955406,
+   "p75": 0.020484664252104316
+  },
+  "natural_gas_fraction": null,
+  "payback_years": {
+   "n": 3,
+   "median": 1.38,
+   "p25": 0.42318300409989,
+   "p75": 2.42
+  }
+ },
+ "2.6211": {
+  "recommended": 3,
+  "implemented": 1,
+  "implementation_rate": 0.333,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.0038372903613661607,
+   "p25": 0.00010080394462687735,
+   "p75": 0.01899028545337175
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.6215": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4325": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7228": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2532": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2525": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7425": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.5115": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2314": {
+  "recommended": 4,
+  "implemented": 2,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": {
+   "n": 4,
+   "median": 0.09503177364855508,
+   "p25": 0.06761647828141151,
+   "p75": 0.1604618395579886
+  },
+  "payback_years": {
+   "n": 4,
+   "median": 2.28423379769835,
+   "p25": 0.5875,
+   "p75": 22.439616898849177
+  }
+ },
+ "2.2313": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2625": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2691": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2428": {
+  "recommended": 2,
+  "implemented": 1,
+  "implementation_rate": 0.5,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.4227": {
+  "recommended": 3,
+  "implemented": 3,
+  "implementation_rate": 1.0,
+  "electricity_fraction": {
+   "n": 3,
+   "median": 0.003930562006502555,
+   "p25": 0.00015732935777268585,
+   "p75": 0.0039423629202178685
+  },
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2151": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.8118": {
+  "recommended": 1,
+  "implemented": 1,
+  "implementation_rate": 1.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.9121": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.2694": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.7131": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1223": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.3417": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1241": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ },
+ "2.1333": {
+  "recommended": 1,
+  "implemented": 0,
+  "implementation_rate": 0.0,
+  "electricity_fraction": null,
+  "natural_gas_fraction": null,
+  "payback_years": null
+ }
+}

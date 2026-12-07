@@ -1,0 +1,3008 @@
+{
+ "2.1111": {
+  "description": "CONTROL PRESSURE ON STEAMER OPERATIONS",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Operations"
+ },
+ "2.1112": {
+  "description": "HEAT OIL TO PROPER TEMPERATURE FOR GOOD ATOMIZATION",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Operations"
+ },
+ "2.1113": {
+  "description": "REDUCE COMBUSTION AIR FLOW TO OPTIMUM",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Operations"
+ },
+ "2.1114": {
+  "description": "LIMIT AND CONTROL SECONDARY COMBUSTION AIR IN FURNACE",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Operations"
+ },
+ "2.1115": {
+  "description": "ELIMINATE COMBUSTIBLE GAS IN FLUE GAS",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Operations"
+ },
+ "2.1116": {
+  "description": "IMPROVE COMBUSTION CONTROL CAPABILITY",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Operations"
+ },
+ "2.1117": {
+  "description": "RELOCATE OVEN / FURNACE TO MORE EFFICIENT LOCATION",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Operations"
+ },
+ "2.1121": {
+  "description": "USE INSULATION IN FURNACES TO FACILITATE HEATING / COOLING",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Hardware"
+ },
+ "2.1122": {
+  "description": "RE-SIZE CHARGING OPENINGS OR ADD A MOVABLE DOOR ON EQUIPMENT",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Hardware"
+ },
+ "2.1123": {
+  "description": "INSTALL AUTOMATIC STACK DAMPER",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Hardware"
+ },
+ "2.1124": {
+  "description": "REPLACE DIRECT FIRED EQUIPMENT WITH STEAM HEAT",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Hardware"
+ },
+ "2.1125": {
+  "description": "CONVERT TO OXY-FUEL BURNERS",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Hardware"
+ },
+ "2.1131": {
+  "description": "REPAIR FAULTY INSULATION IN FURNACES, BOILERS, ETC",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Maintenance"
+ },
+ "2.1132": {
+  "description": "REPAIR FAULTY LOUVERS AND DAMPERS",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Maintenance"
+ },
+ "2.1133": {
+  "description": "ADJUST BURNERS FOR EFFICIENT OPERATION",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Maintenance"
+ },
+ "2.1134": {
+  "description": "ELIMINATE LEAKS IN COMBUSTIBLE GAS LINES",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Maintenance"
+ },
+ "2.1135": {
+  "description": "REPAIR FURNACES AND OVEN DOORS SO THAT THEY SEAL EFFICIENTLY",
+  "category": "Combustion Systems",
+  "subcategory": "FURNACES, OVENS & DIRECTLY FIRED OPERATIONS",
+  "group": "Maintenance"
+ },
+ "2.1211": {
+  "description": "MOVE BOILER TO MORE EFFICIENT LOCATION",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Operation"
+ },
+ "2.1212": {
+  "description": "OPERATE BOILERS ON HIGH FIRE SETTING",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Operation"
+ },
+ "2.1213": {
+  "description": "DIRECT WARMEST AIR TO COMBUSTION INTAKE",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Operation"
+ },
+ "2.1221": {
+  "description": "REPLACE OBSOLETE BURNERS WITH MORE EFFICIENT ONES",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Hardware"
+ },
+ "2.1222": {
+  "description": "INSTALL TURBULATORS",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Hardware"
+ },
+ "2.1223": {
+  "description": "INSTALL SMALLER BOILER (INCREASE HIGH FIRE DUTY CYCLE)",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Hardware"
+ },
+ "2.1224": {
+  "description": "REPLACE BOILER",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Hardware"
+ },
+ "2.1231": {
+  "description": "ESTABLISH BURNER MAINTENANCE SCHEDULE FOR BOILERS",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Maintenance"
+ },
+ "2.1232": {
+  "description": "KEEP BOILER TUBES CLEAN",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Maintenance"
+ },
+ "2.1233": {
+  "description": "ANALYZE FLUE GAS FOR PROPER AIR/FUEL RATIO",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Maintenance"
+ },
+ "2.1241": {
+  "description": "REDUCE EXCESSIVE BOILER BLOWDOWN",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Blowdown"
+ },
+ "2.1242": {
+  "description": "MINIMIZE BOILER BLOWDOWN WITH BETTER FEEDWATER TREATMENT",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Blowdown"
+ },
+ "2.1243": {
+  "description": "USE HEAT FROM BOILER BLOWDOWN TO PREHEAT BOILER FEED WATER",
+  "category": "Combustion Systems",
+  "subcategory": "BOILERS",
+  "group": "Blowdown"
+ },
+ "2.1311": {
+  "description": "REPLACE ELECTRICALLY-OPERATED EQUIPMENT WITH FOSSIL FUEL EQUIPMENT",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Electric to Fossil Fuel"
+ },
+ "2.1321": {
+  "description": "REPLACE FOSSIL FUEL EQUIPMENT WITH ELECTRICAL EQUIPMENT",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Fossil Fuel to Electric"
+ },
+ "2.1331": {
+  "description": "BURN A LESS EXPENSIVE GRADE OF FUEL",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Alternate Fuel"
+ },
+ "2.1332": {
+  "description": "CONVERT COMBUSTION EQUIPMENT TO BURN NATURAL GAS",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Alternate Fuel"
+ },
+ "2.1333": {
+  "description": "CONVERT COMBUSTION EQUIPMENT TO BURN OIL",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Alternate Fuel"
+ },
+ "2.1335": {
+  "description": "REPLACE GASOLINE WITH DIESEL, LPG, OR NATURAL GAS",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Alternate Fuel"
+ },
+ "2.1336": {
+  "description": "INSTALL EQUIPMENT TO UTILIZE WASTE FUEL",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Alternate Fuel"
+ },
+ "2.1391": {
+  "description": "REPLACE PURCHASED STEAM WITH ELECTRIC HEATING",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Miscellaneous"
+ },
+ "2.1392": {
+  "description": "REPLACE PURCHASED STEAM WITH OTHER ENERGY SOURCE",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Miscellaneous"
+ },
+ "2.1393": {
+  "description": "USE STEAM SPARGING OR INJECTIONS IN PLACE OF INDIRECT HEATING",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Miscellaneous"
+ },
+ "2.1394": {
+  "description": "REPLACE STEAM JETS ON VACUUM SYSTEM WITH ELECTRIC MOTOR DRIVEN VACUUM PUMPS",
+  "category": "Combustion Systems",
+  "subcategory": "FUEL SWITCHING",
+  "group": "Miscellaneous"
+ },
+ "2.2111": {
+  "description": "INSTALL STEAM TRAP",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Traps"
+ },
+ "2.2112": {
+  "description": "USE CORRECT SIZE STEAM TRAPS",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Traps"
+ },
+ "2.2113": {
+  "description": "REPAIR OR REPLACE STEAM TRAPS",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Traps"
+ },
+ "2.2114": {
+  "description": "SHUT OFF STEAM TRAPS ON SUPERHEATED STEAM LINES WHEN NOT IN USE",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Traps"
+ },
+ "2.2121": {
+  "description": "INCREASE AMOUNT OF CONDENSATE RETURNED",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Condensate"
+ },
+ "2.2122": {
+  "description": "INSTALL / REPAIR INSULATION ON CONDENSATE LINES",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Condensate"
+ },
+ "2.2123": {
+  "description": "INSULATE FEEDWATER TANK",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Condensate"
+ },
+ "2.2124": {
+  "description": "INSTALL DEAERATOR IN PLACE OF CONDENSATE TANK",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Condensate"
+ },
+ "2.2126": {
+  "description": "LOWER OPERATING PRESSURE OF CONDENSER (STEAM)",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Condensate"
+ },
+ "2.2127": {
+  "description": "FLASH CONDENSATE TO PRODUCE LOWER PRESSURE STEAM",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Condensate"
+ },
+ "2.2128": {
+  "description": "USE STEAM CONDENSATE FOR HOT WATER SUPPLY (NON-POTABLE)",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Condensate"
+ },
+ "2.2134": {
+  "description": "ELIMINATE LEAKS IN HIGH PRESSURE REDUCING STATIONS",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Leaks and Insulation"
+ },
+ "2.2135": {
+  "description": "REPAIR AND ELIMINATE STEAM LEAKS",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Leaks and Insulation"
+ },
+ "2.2136": {
+  "description": "INSTALL/REPAIR INSULATION ON STEAM LINES",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Leaks and Insulation"
+ },
+ "2.2141": {
+  "description": "OPERATE DISTILLATION COLUMNS EFFICIENTLY",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Distillation"
+ },
+ "2.2151": {
+  "description": "CLEAN STEAM COILS IN PROCESSING TANKS",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Maintenance"
+ },
+ "2.2152": {
+  "description": "MAINTAIN STEAM JETS USED FOR VACUUM SYSTEM",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Maintenance"
+ },
+ "2.2153": {
+  "description": "CLOSE OFF UNNEEDED STEAM LINES",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Maintenance"
+ },
+ "2.2161": {
+  "description": "OPTIMIZE OPERATION OF MULTI-STAGE VACUUM STEAM JETS",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Operations"
+ },
+ "2.2162": {
+  "description": "REDUCE EXCESS STEAM BLEEDING",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Operations"
+ },
+ "2.2163": {
+  "description": "USE MINIMUM STEAM OPERATING PRESSURE",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Operations"
+ },
+ "2.2164": {
+  "description": "TURN OFF STEAM TRACING DURING MILD WEATHER",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Operations"
+ },
+ "2.2165": {
+  "description": "SUBSTITUTE AIR FOR STEAM TO ATOMIZE OIL",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Operations"
+ },
+ "2.2191": {
+  "description": "SUBSTITUTE HOT PROCESS FLUIDS FOR STEAM",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Miscellaneous"
+ },
+ "2.2192": {
+  "description": "USE HEAT EXCHANGE FLUIDS INSTEAD OF STEAM IN PIPELINE TRACING SYSTEMS",
+  "category": "Thermal Systems",
+  "subcategory": "STEAM",
+  "group": "Miscellaneous"
+ },
+ "2.2211": {
+  "description": "USE OPTIMUM TEMPERATURE",
+  "category": "Thermal Systems",
+  "subcategory": "HEATING",
+  "group": "Operation"
+ },
+ "2.2212": {
+  "description": "USE MINIMUM SAFE OVEN VENTILATION",
+  "category": "Thermal Systems",
+  "subcategory": "HEATING",
+  "group": "Operation"
+ },
+ "2.2221": {
+  "description": "USE IMMERSION HEATING IN TANKS, MELTING POTS, ETC",
+  "category": "Thermal Systems",
+  "subcategory": "HEATING",
+  "group": "Hardware"
+ },
+ "2.2222": {
+  "description": "CONVERT LIQUID HEATERS FROM UNDERFIRING TO IMMERSION OR SUBMERSION HEATING",
+  "category": "Thermal Systems",
+  "subcategory": "HEATING",
+  "group": "Hardware"
+ },
+ "2.2223": {
+  "description": "ENHANCE SENSITIVITY OF TEMPERATURE CONTROL AND CUTOFF",
+  "category": "Thermal Systems",
+  "subcategory": "HEATING",
+  "group": "Hardware"
+ },
+ "2.2311": {
+  "description": "HEAT TREAT PARTS ONLY TO REQUIRED SPECIFICATIONS OR STANDARDS",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT TREATING",
+  "group": "General"
+ },
+ "2.2312": {
+  "description": "MINIMIZE NON-ESSENTIAL MATERIAL IN HEAT TREATMENT PROCESS",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT TREATING",
+  "group": "General"
+ },
+ "2.2313": {
+  "description": "USE BATCH FIRING WITH KILN \"FURNITURE\" SPECIFICALLY DESIGNED",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT TREATING",
+  "group": "General"
+ },
+ "2.2314": {
+  "description": "REPLACE HEAT TREATING OVEN WITH MORE EFFICIENT UNIT",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT TREATING",
+  "group": "General"
+ },
+ "2.2414": {
+  "description": "USE WASTE HEAT FROM HOT FLUE GASES TO PREHEAT",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Recuperation"
+ },
+ "2.2421": {
+  "description": "INSTALL WASTE HEAT BOILER TO PROVIDE DIRECT POWER",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Other Uses"
+ },
+ "2.2422": {
+  "description": "USE WASTE HEAT FROM HOT FLUE GASES TO GENERATE STEAM",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Other Uses"
+ },
+ "2.2423": {
+  "description": "INSTALL WASTE HEAT BOILER TO PRODUCE STEAM",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Other Uses"
+ },
+ "2.2424": {
+  "description": "USE HEAT IN FLUE GASES TO PREHEAT PRODUCTS OR MATERIALS",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Other Uses"
+ },
+ "2.2425": {
+  "description": "USE FLUE GASES TO HEAT PROCESS OR SERVICE WATER",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Other Uses"
+ },
+ "2.2426": {
+  "description": "USE WASTE HEAT FROM FLUE GASES TO HEAT SPACE CONDITIONING AIR",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Other Uses"
+ },
+ "2.2427": {
+  "description": "USE WASTE HEAT FROM HOT FLUE GASES TO PREHEAT INCOMING FLUIDS",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Other Uses"
+ },
+ "2.2428": {
+  "description": "USE FLUE GASES IN RADIANT HEATER FOR SPACE HEATING, OVENS, ETC",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Flue Gas - Other Uses"
+ },
+ "2.2437": {
+  "description": "RECOVER WASTE HEAT FROM EQUIPMENT",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Heat Recovery from Specific Equipment"
+ },
+ "2.2441": {
+  "description": "PREHEAT BOILER MAKEUP WATER WITH WASTE PROCESS HEAT",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Other Process Waste Heat"
+ },
+ "2.2442": {
+  "description": "PREHEAT COMBUSTION AIR WITH WASTE HEAT",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Other Process Waste Heat"
+ },
+ "2.2443": {
+  "description": "RE-USE OR RECYCLE HOT OR COLD PROCESS EXHAUST AIR",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Other Process Waste Heat"
+ },
+ "2.2444": {
+  "description": "USE HOT PROCESS FLUIDS TO PREHEAT INCOMING PROCESS FLUIDS",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Other Process Waste Heat"
+ },
+ "2.2447": {
+  "description": "HEAT WATER WITH EXHAUST HEAT",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Other Process Waste Heat"
+ },
+ "2.2449": {
+  "description": "RECOVER HEAT FROM EXHAUSTED STEAM, HOT AIR OR HOT WATER",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Other Process Waste Heat"
+ },
+ "2.2491": {
+  "description": "USE COOLING AIR WHICH COOLS HOT WORK PIECES FOR SPACE HEATING",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Miscellaneous"
+ },
+ "2.2492": {
+  "description": "USE “HEAT WHEEL” OR OTHER HEAT EXCHANGER TO CROSS-EXCHANGE BUILDING EXHAUST AIR WITH MAKE-UP AIR",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT RECOVERY",
+  "group": "Miscellaneous"
+ },
+ "2.2511": {
+  "description": "INSULATE BARE EQUIPMENT",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Insulation"
+ },
+ "2.2514": {
+  "description": "COVER OPEN TANKS 2.2515 USE OPTIMUM THICKNESS INSULATION",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Insulation"
+ },
+ "2.2515": {
+  "description": "USE OPTIMUM THICKNESS INSULATION",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Insulation"
+ },
+ "2.2521": {
+  "description": "ISOLATE STEAM LINES TO AVOID HEATING AIR CONDITIONED AREAS",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Isolation"
+ },
+ "2.2522": {
+  "description": "ISOLATE HOT OR COLD EQUIPMENT",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Isolation"
+ },
+ "2.2523": {
+  "description": "REDUCE INFILTRATION; ISOLATE HOT EQUIPMENT FROM REFRIGERATED AREAS",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Isolation"
+ },
+ "2.2524": {
+  "description": "AVOID COOLING OF PROCESS STREAMS OR MATERIALS THAT MUST SUBSEQUENTLY BE HEATED",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Isolation"
+ },
+ "2.2525": {
+  "description": "ELIMINATE COOLING OF PROCESS STREAMS WHICH SUBSEQUENTLY MUST BE HEATED AND VICE VERSA",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Isolation"
+ },
+ "2.2531": {
+  "description": "RE-SIZE CHARGING OPENINGS OR ADD MOVABLE COVER OR DOOR",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Infiltration"
+ },
+ "2.2532": {
+  "description": "USE ONLY AMOUNT OF AIR NECESSARY TO PREVENT EXPLOSION HAZARD",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Infiltration"
+ },
+ "2.2533": {
+  "description": "REPLACE AIR CURTAIN DOORS WITH SOLID DOORS",
+  "category": "Thermal Systems",
+  "subcategory": "HEAT CONTAINMENT",
+  "group": "Infiltration"
+ },
+ "2.2611": {
+  "description": "MODERATE COOLING TOWER OUTLET TEMPERATURE",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Cooling Towers"
+ },
+ "2.2612": {
+  "description": "USE COOLING TOWER WATER INSTEAD OF REFRIGERATION",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Cooling Towers"
+ },
+ "2.2613": {
+  "description": "USE ANTIFREEZE IN COOLING TOWERS TO ALLOW WINTER USE",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Cooling Towers"
+ },
+ "2.2614": {
+  "description": "USE COOLING TOWER OR ECONOMIZER TO REPLACE CHILLER COOLING",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Cooling Towers"
+ },
+ "2.2615": {
+  "description": "CLEAN CONDENSER TUBES",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Cooling Towers"
+ },
+ "2.2621": {
+  "description": "MODIFY REFRIGERATION SYSTEM TO OPERATE AT A LOWER PRESSURE",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Chillers and Refrigeration"
+ },
+ "2.2622": {
+  "description": "REPLACE EXISTING CHILLER WITH HIGH EFFICIENCY MODEL",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Chillers and Refrigeration"
+ },
+ "2.2623": {
+  "description": "MINIMIZE CONDENSER COOLING WATER TEMPERATURE",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Chillers and Refrigeration"
+ },
+ "2.2624": {
+  "description": "USE COLD WASTE WATER TO COOL CHILLER FEED WATER",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Chillers and Refrigeration"
+ },
+ "2.2625": {
+  "description": "CHILL WATER TO THE HIGHEST TEMPERATURE POSSIBLE",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Chillers and Refrigeration"
+ },
+ "2.2626": {
+  "description": "AVOID FROST FORMATION ON EVAPORATORS",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Chillers and Refrigeration"
+ },
+ "2.2627": {
+  "description": "USE MULTIPLE-EFFECT EVAPORATORS",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Chillers and Refrigeration"
+ },
+ "2.2628": {
+  "description": "UTILIZE A LESS EXPENSIVE COOLING METHOD",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Chillers and Refrigeration"
+ },
+ "2.2691": {
+  "description": "SHUT OFF COOLING IF COLD OUTSIDE AIR WILL COOL PROCESS",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Miscellaneous"
+ },
+ "2.2692": {
+  "description": "USE OUTSIDE COLD WATER SOURCE AS A SUPPLY OF COOLING WATER",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Miscellaneous"
+ },
+ "2.2693": {
+  "description": "USE WASTE HEAT STEAM FOR ABSORPTION REFRIGERATION",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Miscellaneous"
+ },
+ "2.2694": {
+  "description": "USE HIGHEST TEMPERATURE FOR CHILLING OR COLD STORAGE",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Miscellaneous"
+ },
+ "2.2695": {
+  "description": "USE CASCADE SYSTEM OF RECIRCULATING DURING COLD WEATHER TO AVOID SUB-COOLING",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Miscellaneous"
+ },
+ "2.2696": {
+  "description": "USE EXCESS COLD PROCESS FLUID FOR INDUSTRIAL COOLING NEEDS",
+  "category": "Thermal Systems",
+  "subcategory": "COOLING",
+  "group": "Miscellaneous"
+ },
+ "2.2711": {
+  "description": "UTILIZE OUTSIDE AIR INSTEAD OF CONDITIONED AIR FOR DRYING",
+  "category": "Thermal Systems",
+  "subcategory": "DRYING",
+  "group": "Use of Air"
+ },
+ "2.3111": {
+  "description": "HEAT WATER DURING OFF-PEAK PERIODS AND STORE FOR LATER USE",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Thermal Energy Storage"
+ },
+ "2.3112": {
+  "description": "STORE HEATED / COOLED WATER FOR USE DURING PEAK DEMAND PERIODS",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Thermal Energy Storage"
+ },
+ "2.3113": {
+  "description": "MAKE ICE DURING OFF PEAK HOURS FOR COOLING",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Thermal Energy Storage"
+ },
+ "2.3131": {
+  "description": "RESCHEDULE PLANT OPERATIONS OR REDUCE LOAD TO AVOID PEAKS",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Scheduling"
+ },
+ "2.3132": {
+  "description": "RECHARGE BATTERIES ON DURING OFF-PEAK DEMAND PERIODS",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Scheduling"
+ },
+ "2.3133": {
+  "description": "CONSIDER THREE OR FOUR DAYS AROUND-THE-CLOCK OPERATION RATHER THAN ONE OR TWO SHIFTS PER DAY",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Scheduling"
+ },
+ "2.3134": {
+  "description": "SHIFT FROM DAYTIME TO NIGHTTIME OPERATION",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Scheduling"
+ },
+ "2.3135": {
+  "description": "SCHEDULE ROUTINE MAINTENANCE DURING NON-OPERATING PERIODS",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Scheduling"
+ },
+ "2.3136": {
+  "description": "OVERLAP CUSTODIAL SERVICES WITH NORMAL DAY HOURS",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Scheduling"
+ },
+ "2.3137": {
+  "description": "USE POWER DURING OFF-PEAK PERIODS",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Scheduling"
+ },
+ "2.3141": {
+  "description": "USE BATTERIES FOR DEMAND CONTROL",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Battery Storage"
+ },
+ "2.3142": {
+  "description": "USE BATTERIES FOR POWER QUALITY ISSUES",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Battery Storage"
+ },
+ "2.3191": {
+  "description": "USE DEMAND CONTROLLER OR LOAD SHEDDER",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Miscellaneous"
+ },
+ "2.3192": {
+  "description": "USE FOSSIL FUEL POWERED GENERATOR DURING PEAK DEMAND PERIODS",
+  "category": "Electrical Power",
+  "subcategory": "DEMAND MANAGEMENT",
+  "group": "Miscellaneous"
+ },
+ "2.3212": {
+  "description": "OPTIMIZE PLANT POWER FACTOR",
+  "category": "Electrical Power",
+  "subcategory": "POWER FACTOR",
+  "group": "General"
+ },
+ "2.3311": {
+  "description": "REPLACE DC EQUIPMENT WITH AC EQUIPMENT",
+  "category": "Electrical Power",
+  "subcategory": "GENERATION OF POWER",
+  "group": "DC"
+ },
+ "2.3312": {
+  "description": "INSTALL EFFICIENT RECTIFIERS",
+  "category": "Electrical Power",
+  "subcategory": "GENERATION OF POWER",
+  "group": "DC"
+ },
+ "2.3321": {
+  "description": "USE STEAM PRESSURE REDUCTION TO GENERATE POWER",
+  "category": "Electrical Power",
+  "subcategory": "GENERATION OF POWER",
+  "group": "AC"
+ },
+ "2.3322": {
+  "description": "USE EXISTING DAM TO GENERATE ELECTRICITY",
+  "category": "Electrical Power",
+  "subcategory": "GENERATION OF POWER",
+  "group": "AC"
+ },
+ "2.3323": {
+  "description": "INSTALL EMISSIONS CONTROLS TO INCREASE CAPACITY",
+  "category": "Electrical Power",
+  "subcategory": "GENERATION OF POWER",
+  "group": "AC"
+ },
+ "2.3411": {
+  "description": "REPLACE ELECTRIC MOTORS WITH BACK PRESSURE STEAM TURBINES AND USE EXHAUST STEAM FOR PROCESS HEAT",
+  "category": "Electrical Power",
+  "subcategory": "COGENERATION",
+  "group": "General"
+ },
+ "2.3412": {
+  "description": "USE WASTE HEAT TO PRODUCE STEAM TO DRIVE A STEAM TURBINE- GENERATOR",
+  "category": "Electrical Power",
+  "subcategory": "COGENERATION",
+  "group": "General"
+ },
+ "2.3413": {
+  "description": "BURN FOSSIL FUEL TO PRODUCE STEAM TO DRIVE A STEAM TURBINE- GENERATOR AND USE STEAM EXHAUST FOR HEAT",
+  "category": "Electrical Power",
+  "subcategory": "COGENERATION",
+  "group": "General"
+ },
+ "2.3414": {
+  "description": "BURN WASTE TO PRODUCE STEAM TO DRIVE A STEAM TURBINE GENERATOR SET AND USE STEAM EXHAUST FOR HEAT",
+  "category": "Electrical Power",
+  "subcategory": "COGENERATION",
+  "group": "General"
+ },
+ "2.3415": {
+  "description": "USE A FOSSIL FUEL ENGINE TO COGENERATE ELECTRICITY OR MOTIVE POWER; AND UTILIZE HEAT",
+  "category": "Electrical Power",
+  "subcategory": "COGENERATION",
+  "group": "General"
+ },
+ "2.3416": {
+  "description": "USE COMBINED CYCLE GAS TURBINE GENERATOR SETS WITH WASTE HEAT BOILERS CONNECTED TO TURBINE EXHAUST",
+  "category": "Electrical Power",
+  "subcategory": "COGENERATION",
+  "group": "General"
+ },
+ "2.3417": {
+  "description": "USE WASTE HEAT WITH A CLOSED-CYCLE GAS TURBINE-GENERATOR SET TO COGENERATE ELECTRICITY AND HEAT",
+  "category": "Electrical Power",
+  "subcategory": "COGENERATION",
+  "group": "General"
+ },
+ "2.3511": {
+  "description": "USE PLANT OWNED TRANSFORMERS OR LEASE TRANSFORMERS",
+  "category": "Electrical Power",
+  "subcategory": "TRANSMISSION",
+  "group": "Transformers"
+ },
+ "2.3512": {
+  "description": "DE-ENERGIZE EXCESS TRANSFORMER CAPACITY",
+  "category": "Electrical Power",
+  "subcategory": "TRANSMISSION",
+  "group": "Transformers"
+ },
+ "2.3513": {
+  "description": "CONSIDER POWER LOSS AS WELL AS INITIAL LOADS AND LOAD GROWTH IN DOWN-SIZING TRANSFORMERS",
+  "category": "Electrical Power",
+  "subcategory": "TRANSMISSION",
+  "group": "Transformers"
+ },
+ "2.3521": {
+  "description": "REDUCE LOAD ON ELECTRICAL CONDUCTOR TO REDUCE HEATING LOSSES",
+  "category": "Electrical Power",
+  "subcategory": "TRANSMISSION",
+  "group": "Conductor Size"
+ },
+ "2.3522": {
+  "description": "INCREASE ELECTRICAL CONDUCTOR SIZE TO REDUCE DISTRIBUTION LOSSES",
+  "category": "Electrical Power",
+  "subcategory": "TRANSMISSION",
+  "group": "Conductor Size"
+ },
+ "2.4111": {
+  "description": "UTILIZE ENERGY-EFFICIENT BELTS AND OTHER IMPROVED MECHANISMS",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Operation"
+ },
+ "2.4112": {
+  "description": "INSTALL SOFT-START TO ELIMINATE NUISANCE TRIPS",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Operation"
+ },
+ "2.4113": {
+  "description": "INSTALL MOTOR VOLTAGE CONTROLLER ON LIGHTLY LOADED MOTORS",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Operation"
+ },
+ "2.4132": {
+  "description": "SIZE ELECTRIC MOTORS FOR PEAK OPERATING EFFICIENCY",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Hardware"
+ },
+ "2.4133": {
+  "description": "USE MOST EFFICIENT TYPE OF ELECTRIC MOTORS",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Hardware"
+ },
+ "2.4134": {
+  "description": "REPLACE ELECTRIC MOTOR WITH FOSSIL FUEL ENGINE",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Hardware"
+ },
+ "2.4145": {
+  "description": "INSTALL ISOLATION TRANSFORMER ON ADJUSTABLE FREQUENCY DRIVE",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor System Drives"
+ },
+ "2.4146": {
+  "description": "USE ADJUSTABLE FREQUENCY DRIVE OR MULTIPLE SPEED MOTORS ON EXISTING SYSTEM",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor System Drives"
+ },
+ "2.4151": {
+  "description": "DEVELOP A REPAIR/REPLACE POLICY",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor Maintenance/Repair"
+ },
+ "2.4152": {
+  "description": "USE ONLY CERTIFIED MOTOR REPAIR SHOPS",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor Maintenance/Repair"
+ },
+ "2.4153": {
+  "description": "AVOID EMERGENCY REWIND OF MOTORS",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor Maintenance/Repair"
+ },
+ "2.4154": {
+  "description": "AVOID REWINDING MOTORS MORE THAN TWICE",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor Maintenance/Repair"
+ },
+ "2.4155": {
+  "description": "STANDARDIZE MOTOR INVENTORY",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor Maintenance/Repair"
+ },
+ "2.4156": {
+  "description": "ESTABLISH A PREVENTATIVE MAINTENANCE PROGRAM",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor Maintenance/Repair"
+ },
+ "2.4157": {
+  "description": "ESTABLISH A PREDICTIVE MAINTENANCE PROGRAM",
+  "category": "Motor Systems",
+  "subcategory": "MOTORS",
+  "group": "Motor Maintenance/Repair"
+ },
+ "2.4221": {
+  "description": "INSTALL COMPRESSOR AIR INTAKES IN COOLEST LOCATIONS",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Hardware"
+ },
+ "2.4222": {
+  "description": "INSTALL ADEQUATE DRYERS ON AIR LINES TO ELIMINATE BLOWDOWN",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Hardware"
+ },
+ "2.4223": {
+  "description": "INSTALL DIRECT ACTING UNITS IN PLACE OF COMPRESSED AIR PRESSURE SYSTEM IN SAFETY SYSTEM",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Hardware"
+ },
+ "2.4224": {
+  "description": "UPGRADE CONTROLS ON COMPRESSORS",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Hardware"
+ },
+ "2.4225": {
+  "description": "INSTALL COMMON HEADER ON COMPRESSORS",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Hardware"
+ },
+ "2.4226": {
+  "description": "USE / PURCHASE OPTIMUM SIZED COMPRESSOR",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Hardware"
+ },
+ "2.4227": {
+  "description": "USE COMPRESSOR AIR FILTERS",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Hardware"
+ },
+ "2.4231": {
+  "description": "REDUCE THE PRESSURE OF COMPRESSED AIR TO THE MINIMUM REQUIRED",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Operations"
+ },
+ "2.4234": {
+  "description": "COOL COMPRESSOR AIR INTAKE WITH HEAT EXCHANGER",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Operations"
+ },
+ "2.4235": {
+  "description": "REMOVE OR CLOSE OFF UNNEEDED COMPRESSED AIR LINES",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Operations"
+ },
+ "2.4236": {
+  "description": "ELIMINATE LEAKS IN INERT GAS AND COMPRESSED AIR LINES/ VALVES",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Operations"
+ },
+ "2.4237": {
+  "description": "SUBSTITUTE COMPRESSED AIR COOLING WITH WATER OR AIR COOLING",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Operations"
+ },
+ "2.4238": {
+  "description": "DO NOT USE COMPRESSED AIR FOR PERSONAL COOLING",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Operations"
+ },
+ "2.4239": {
+  "description": "ELIMINATE OR REDUCE COMPRESSED AIR USAGE",
+  "category": "Motor Systems",
+  "subcategory": "AIR COMPRESSORS",
+  "group": "Operations"
+ },
+ "2.4311": {
+  "description": "RECOVER MECHANICAL ENERGY",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Operations"
+ },
+ "2.4312": {
+  "description": "IMPROVE LUBRICATION PRACTICES",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Operations"
+ },
+ "2.4313": {
+  "description": "PROVIDE PROPER MAINTENANCE / OF MOTOR DRIVEN EQUIPMENT",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Operations"
+ },
+ "2.4314": {
+  "description": "USE SYNTHETIC LUBRICANT",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Operations"
+ },
+ "2.4321": {
+  "description": "UPGRADE OBSOLETE EQUIPMENT",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Hardware"
+ },
+ "2.4322": {
+  "description": "USE OR REPLACE WITH ENERGY EFFICIENT SUBSTITUTES",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Hardware"
+ },
+ "2.4323": {
+  "description": "USE OPTIMUM SIZE AND CAPACITY EQUIPMENT",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Hardware"
+ },
+ "2.4324": {
+  "description": "REPLACE HYDRAULIC / PNEUMATIC EQUIPMENT WITH ELECTRIC EQUIPMENT",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Hardware"
+ },
+ "2.4325": {
+  "description": "UPGRADE CONVEYORS",
+  "category": "Motor Systems",
+  "subcategory": "OTHER EQUIPMENT",
+  "group": "Hardware"
+ },
+ "2.5111": {
+  "description": "CONVERT FROM INDIRECT TO DIRECT FIRED SYSTEMS",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Thermal"
+ },
+ "2.5112": {
+  "description": "USE CONTINUOUS EQUIPMENT WHICH RETAINS PROCESS HEATING CONVEYORS WITHIN THE HEATED CHAMBER",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Thermal"
+ },
+ "2.5113": {
+  "description": "USE DIRECT FLAME IMPINGEMENT OR INFRARED PROCESSING FOR CHAMBER TYPE HEATING",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Thermal"
+ },
+ "2.5114": {
+  "description": "USE SHAFT TYPE FURNACES FOR PREHEATING INCOMING MATERIAL",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Thermal"
+ },
+ "2.5115": {
+  "description": "REPOSITION OVEN WALLS TO REDUCE HEATED SPACE",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Thermal"
+ },
+ "2.5117": {
+  "description": "CONVERT TO INDIRECT TEMPERATURE CONTROL SYSTEM",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Thermal"
+ },
+ "2.5121": {
+  "description": "REDESIGN FLOW TO MINIMIZE MASS TRANSFER LENGTH",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Mechanical"
+ },
+ "2.5122": {
+  "description": "REPLACE HIGH RESISTANCE DUCTS, PIPES, AND FITTINGS",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Mechanical"
+ },
+ "2.5123": {
+  "description": "REDUCE FLUID FLOW RATES",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Mechanical"
+ },
+ "2.5124": {
+  "description": "USE GRAVITY FEEDS WHEREVER POSSIBLE",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Mechanical"
+ },
+ "2.5125": {
+  "description": "SIZE AIR HANDLING GRILLS/ DUCTS COILS TO MINIMIZE AIR RESISTANCE",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Mechanical"
+ },
+ "2.5191": {
+  "description": "MODIFY DYE BECK",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Miscellaneous"
+ },
+ "2.5192": {
+  "description": "MODIFY TEXTILE DRYERS",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Miscellaneous"
+ },
+ "2.5193": {
+  "description": "CONVERT FROM BATCH TO CONTINUOUS OPERATION",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Miscellaneous"
+ },
+ "2.5194": {
+  "description": "REDESIGN PROCESS",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Miscellaneous"
+ },
+ "2.5195": {
+  "description": "CHANGE PRODUCT DESIGN TO REDUCE ENERGY REQUIREMENTS",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Miscellaneous"
+ },
+ "2.5196": {
+  "description": "USE SMALL NUMBER OF HIGH OUTPUT UNITS INSTEAD OF MANY SMALL INEFFICIENT UNITS",
+  "category": "Industrial Design",
+  "subcategory": "SYSTEMS",
+  "group": "Miscellaneous"
+ },
+ "2.6121": {
+  "description": "REDUCE HOT WATER TEMPERATURE TO THE MINIMUM REQUIRED",
+  "category": "Operations",
+  "subcategory": "MAINTENANCE",
+  "group": "General"
+ },
+ "2.6122": {
+  "description": "ADJUST VENTS TO MINIMIZE ENERGY USE",
+  "category": "Operations",
+  "subcategory": "MAINTENANCE",
+  "group": "General"
+ },
+ "2.6123": {
+  "description": "REMOVE UNNEEDED SERVICE LINES TO ELIMINATE POTENTIAL LEAKS",
+  "category": "Operations",
+  "subcategory": "MAINTENANCE",
+  "group": "General"
+ },
+ "2.6124": {
+  "description": "ESTABLISH EQUIPMENT MAINTENANCE SCHEDULE",
+  "category": "Operations",
+  "subcategory": "MAINTENANCE",
+  "group": "General"
+ },
+ "2.6125": {
+  "description": "KEEP EQUIPMENT CLEAN",
+  "category": "Operations",
+  "subcategory": "MAINTENANCE",
+  "group": "General"
+ },
+ "2.6126": {
+  "description": "KEEP SOLID FUELS / RAW MATERIALS DRY",
+  "category": "Operations",
+  "subcategory": "MAINTENANCE",
+  "group": "General"
+ },
+ "2.6127": {
+  "description": "MAINTAIN AIR FILTERS BY CLEANING OR REPLACEMENT",
+  "category": "Operations",
+  "subcategory": "MAINTENANCE",
+  "group": "General"
+ },
+ "2.6211": {
+  "description": "CONSERVE ENERGY BY EFFICIENT USE OF VENDING MACHINES",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Use Reduction"
+ },
+ "2.6212": {
+  "description": "TURN OFF EQUIPMENT DURING BREAKS, REDUCE OPERATING TIME",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Use Reduction"
+ },
+ "2.6213": {
+  "description": "TURN OFF STEAM / HOT WATER LINES LEADING TO SPACE HEATING UNITS",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Use Reduction"
+ },
+ "2.6214": {
+  "description": "SHUT OFF PILOTS IN STANDBY EQUIPMENT",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Use Reduction"
+ },
+ "2.6215": {
+  "description": "SHUT OFF AIR CONDITIONING IN WINTER HEATING SEASON",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Use Reduction"
+ },
+ "2.6218": {
+  "description": "TURN OFF EQUIPMENT WHEN NOT IN USE",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Use Reduction"
+ },
+ "2.6221": {
+  "description": "USE MOST EFFICIENT EQUIPMENT AT ITS MAXIMUM CAPACITY AND LESS EFFICIENT EQUIPMENT ONLY WHEN NECESSARY",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Scheduling"
+ },
+ "2.6222": {
+  "description": "USE DRYING OVEN (BATCH TYPE) ON ALTERNATE DAYS OR OTHER OPTIMUM SCHEDULE TO RUN EQUIPMENT WITH FULL LOADS",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Scheduling"
+ },
+ "2.6223": {
+  "description": "SCHEDULE USE OF ELEVATORS TO CONSERVE ENERGY",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Scheduling"
+ },
+ "2.6224": {
+  "description": "SCHEDULE BAKING TIMES OF SMALL AND LARGE COMPONENTS",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Scheduling"
+ },
+ "2.6225": {
+  "description": "ELIMINATE THIRD SHIFT",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Scheduling"
+ },
+ "2.6226": {
+  "description": "OPTIMIZE FILTRATION CLEANING/ REPLACEMENT TO MINIMIZE AIR RESISTANCE",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Scheduling"
+ },
+ "2.6231": {
+  "description": "UTILIZE CONTROLS TO OPERATE EQUIPMENT ONLY WHEN NEEDED",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Automation"
+ },
+ "2.6232": {
+  "description": "INSTALL SET-BACK TIMERS",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Equipment Automation"
+ },
+ "2.6241": {
+  "description": "REDUCE TEMPERATURE OF PROCESS EQUIPMENT WHEN ON STANDBY",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Load Reduction"
+ },
+ "2.6242": {
+  "description": "MINIMIZE OPERATION OF EQUIPMENT MAINTAINED IN STANDBY CONDITION",
+  "category": "Operations",
+  "subcategory": "EQUIPMENT CONTROL",
+  "group": "Load Reduction"
+ },
+ "2.7111": {
+  "description": "REDUCE ILLUMINATION TO MINIMUM NECESSARY LEVELS",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Level"
+ },
+ "2.7121": {
+  "description": "UTILIZE DAYLIGHT WHENEVER POSSIBLE IN LIEU OF ARTIFICIAL LIGHT",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Operation"
+ },
+ "2.7122": {
+  "description": "DISCONNECT BALLASTS",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Operation"
+ },
+ "2.7123": {
+  "description": "KEEP LAMPS AND REFLECTORS CLEAN",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Operation"
+ },
+ "2.7124": {
+  "description": "MAKE A PRACTICE OF TURNING OFF LIGHTS WHEN NOT NEEDED",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Operation"
+ },
+ "2.7131": {
+  "description": "ADD AREA LIGHTING SWITCHES",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Controls"
+ },
+ "2.7132": {
+  "description": "INSTALL TIMERS ON LIGHT SWITCHES IN LITTLE USED AREAS",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Controls"
+ },
+ "2.7133": {
+  "description": "USE SEPARATE SWITCHES ON PERIMETER LIGHTING WHICH MAY BE TURNED OFF WHEN NATURAL LIGHT IS AVAILABLE",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Controls"
+ },
+ "2.7134": {
+  "description": "USE PHOTOCELL CONTROLS",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Controls"
+ },
+ "2.7135": {
+  "description": "INSTALL OCCUPANCY SENSORS",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Controls"
+ },
+ "2.7141": {
+  "description": "LOWER LIGHT FIXTURES IN HIGH CEILING AREAS",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Hardware"
+ },
+ "2.7142": {
+  "description": "UTILIZE HIGHER EFFICIENCY LAMPS AND/OR BALLASTS",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Hardware"
+ },
+ "2.7144": {
+  "description": "INSTALL SPECTRAL REFLECTORS / DELAMP",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Hardware"
+ },
+ "2.7145": {
+  "description": "INSTALL SKYLIGHTS",
+  "category": "Building and Grounds",
+  "subcategory": "LIGHTING",
+  "group": "Hardware"
+ },
+ "2.7211": {
+  "description": "CLEAN AND MAINTAIN REFRIGERANT CONDENSERS AND TOWERS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Maintenance"
+ },
+ "2.7212": {
+  "description": "INSTALL OR UPGRADE INSULATION ON HVAC DISTRIBUTION SYSTEMS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Maintenance"
+ },
+ "2.7221": {
+  "description": "LOWER TEMPERATURE DURING THE WINTER SEASON AND VICE-VERSA",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Operation"
+ },
+ "2.7224": {
+  "description": "REDUCE SPACE CONDITIONING DURING NON-WORKING HOURS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Operation"
+ },
+ "2.7225": {
+  "description": "CLOSE OUTDOOR AIR DAMPERS DURING WARM-UP / COOL-DOWN PERIODS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Operation"
+ },
+ "2.7226": {
+  "description": "USE COMPUTER PROGRAMS TO OPTIMIZE HVAC PERFORMANCE",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Operation"
+ },
+ "2.7227": {
+  "description": "USE WATER ON AIR CONDITIONING EXCHANGER",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Operation"
+ },
+ "2.7228": {
+  "description": "AVOID INTRODUCING HOT, HUMID, OR DIRTY AIR INTO HVAC SYSTEM",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Operation"
+ },
+ "2.7229": {
+  "description": "AIR CONDITION ONLY SPACE NECESSARY",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Operation"
+ },
+ "2.7231": {
+  "description": "USE RADIANT HEATER FOR SPOT HEATING",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Heating / Cooling"
+ },
+ "2.7232": {
+  "description": "REPLACE EXISTING HVAC UNIT WITH HIGH EFFICIENCY MODEL",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Heating / Cooling"
+ },
+ "2.7233": {
+  "description": "USE PROPERLY DESIGNED AND SIZED HVAC EQUIPMENT",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Heating / Cooling"
+ },
+ "2.7234": {
+  "description": "USE HEAT PUMP FOR SPACE CONDITIONING",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Heating / Cooling"
+ },
+ "2.7235": {
+  "description": "INSTALL FOSSIL FUEL MAKE-UP AIR UNIT",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Heating / Cooling"
+ },
+ "2.7241": {
+  "description": "INSTALL OUTSIDE AIR DAMPER / ECONOMIZER ON HVAC UNIT",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Air Circulation"
+ },
+ "2.7242": {
+  "description": "CHANGE ZONE REHEAT COILS TO VARIABLE AIR VOLUME BOXES",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Air Circulation"
+ },
+ "2.7243": {
+  "description": "IMPROVE AIR CIRCULATION WITH DESTRATIFICATION FANS / OTHER METHODS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Air Circulation"
+ },
+ "2.7244": {
+  "description": "REVISE SMOKE CLEANUP FROM OPERATIONS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Air Circulation"
+ },
+ "2.7245": {
+  "description": "USE DIRECT AIR SUPPLY TO EXHAUST HOODS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Hardware - Air Circulation"
+ },
+ "2.7251": {
+  "description": "REDUCE AIR CONDITIONING LOAD BY EVAPORATING WATER FROM ROOF",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Evaporation"
+ },
+ "2.7252": {
+  "description": "UTILIZE AN EVAPORATIVE AIR PRE-COOLER OR OTHER HEAT EXCHANGER IN AC SYSTEM",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Evaporation"
+ },
+ "2.7261": {
+  "description": "INSTALL TIMERS AND/OR THERMOSTATS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Controls"
+ },
+ "2.7262": {
+  "description": "SEPARATE CONTROLS OF AIR HANDLERS FROM AC/ HEATING SYSTEMS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Controls"
+ },
+ "2.7263": {
+  "description": "LOWER COMPRESSOR PRESSURE THROUGH A/C SYSTEM MODIFICATION",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Controls"
+ },
+ "2.7264": {
+  "description": "INTERLOCK HEATING AND AIR CONDITIONING SYSTEMS TO PREVENT SIMULTANEOUS OPERATION",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Controls"
+ },
+ "2.7271": {
+  "description": "REPLACE ELECTRIC REHEAT WITH HEAT PIPES",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Humidity Control"
+ },
+ "2.7272": {
+  "description": "INSTALL HEAT PIPES / RAISE COOLING SETPOINT",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Humidity Control"
+ },
+ "2.7273": {
+  "description": "INSTALL DESICCANT HUMIDITY CONTROL SYSTEM",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Humidity Control"
+ },
+ "2.7291": {
+  "description": "RESCHEDULE AND REARRANGE MULTIPLE-SOURCE HEATING SYSTEMS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Miscellaneous"
+ },
+ "2.7292": {
+  "description": "LOWER CEILING TO REDUCE CONDITIONED SPACE",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Miscellaneous"
+ },
+ "2.7293": {
+  "description": "MODIFY SPRINKLER SYSTEM TO REDUCE HEATING REQUIREMENTS",
+  "category": "Building and Grounds",
+  "subcategory": "SPACE CONDITIONING",
+  "group": "Miscellaneous"
+ },
+ "2.7311": {
+  "description": "VENTILATION SYSTEM TO SHUT OFF WHEN ROOM IS NOT IN USE",
+  "category": "Building and Grounds",
+  "subcategory": "VENTILATION",
+  "group": "General"
+ },
+ "2.7312": {
+  "description": "MINIMIZE USE OF OUTSIDE MAKE-UP AIR FOR VENTILATION EXCEPT WHEN USED FOR ECONOMIZER CYCLE",
+  "category": "Building and Grounds",
+  "subcategory": "VENTILATION",
+  "group": "General"
+ },
+ "2.7313": {
+  "description": "RECYCLE AIR FOR HEATING, VENTILATION AND AIR CONDITIONING",
+  "category": "Building and Grounds",
+  "subcategory": "VENTILATION",
+  "group": "General"
+ },
+ "2.7314": {
+  "description": "REDUCE VENTILATION AIR",
+  "category": "Building and Grounds",
+  "subcategory": "VENTILATION",
+  "group": "General"
+ },
+ "2.7316": {
+  "description": "CENTRALIZE CONTROL OF EXHAUST FANS TO ENSURE THEIR SHUTDOWN, OR ESTABLISH PROGRAM TO ENSURE MANUAL SHUTDOWN",
+  "category": "Building and Grounds",
+  "subcategory": "VENTILATION",
+  "group": "General"
+ },
+ "2.7421": {
+  "description": "REDUCE GLAZED AREAS IN BUILDINGS",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Solar Loading"
+ },
+ "2.7422": {
+  "description": "PLANT TREES OR SHRUBS NEAR WINDOWS TO SHIELD FROM SUNLIGHT",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Solar Loading"
+ },
+ "2.7423": {
+  "description": "REDUCE HEAT GAIN BY WINDOW TINTING",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Solar Loading"
+ },
+ "2.7424": {
+  "description": "SHADE WINDOWS FROM SUMMER SUN",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Solar Loading"
+ },
+ "2.7425": {
+  "description": "CLEAN OR COLOR ROOF TO REDUCE SOLAR LOAD",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Solar Loading"
+ },
+ "2.7441": {
+  "description": "REPLACE BROKEN WINDOWS AND/OR WINDOW SASH",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Infiltration"
+ },
+ "2.7442": {
+  "description": "KEEP DOORS AND WINDOWS SHUT WHEN NOT ON USE",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Infiltration"
+ },
+ "2.7444": {
+  "description": "CLOSE HOLES AND OPENINGS IN BUILDING SUCH AS BROKEN WINDOWS",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Infiltration"
+ },
+ "2.7446": {
+  "description": "UTILIZE SENSORS CONTROLLING ROOF AND WALL OPENINGS",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Infiltration"
+ },
+ "2.7447": {
+  "description": "INSTALL VINYL STRIP / HIGH SPEED / AIR CURTAIN DOORS",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Infiltration"
+ },
+ "2.7491": {
+  "description": "INSULATE GLAZING, WALLS, CEILINGS, AND ROOFS",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Miscellaneous"
+ },
+ "2.7492": {
+  "description": "USE PROPER THICKNESS OF INSULATION ON BUILDING ENVELOPE",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Miscellaneous"
+ },
+ "2.7493": {
+  "description": "USE DOUBLE OR TRIPLE GLAZED WINDOWS TO MAINTAIN HIGHER RELATIVE HUMIDITY AND TO REDUCE HEAT LOSSES",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Miscellaneous"
+ },
+ "2.7494": {
+  "description": "INSTALL STORM WINDOWS AND DOORS",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Miscellaneous"
+ },
+ "2.7495": {
+  "description": "INSTALL REPLACEMENT DOORS",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Miscellaneous"
+ },
+ "2.7496": {
+  "description": "INSTALL PARTITIONS TO REDUCE SIZE OF CONDITIONED SPACE",
+  "category": "Building and Grounds",
+  "subcategory": "BUILDING ENVELOPE",
+  "group": "Miscellaneous"
+ },
+ "2.8112": {
+  "description": "COMBINE UTILITY METERS",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Utility Costs"
+ },
+ "2.8113": {
+  "description": "PURCHASE GAS DIRECTLY FROM A CONTRACT GAS SUPPLIER",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Utility Costs"
+ },
+ "2.8114": {
+  "description": "CHANGE RATE SCHEDULES OR OTHER CHANGES IN UTILITY SERVICE",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Utility Costs"
+ },
+ "2.8115": {
+  "description": "BASE UTILITY CHARGES ON USAGE RATHER THAN AREA OCCUPIED",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Utility Costs"
+ },
+ "2.8117": {
+  "description": "INSTALL SUB-METERING EQUIPMENT",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Utility Costs"
+ },
+ "2.8118": {
+  "description": "CHECK FOR ACCURACY OF UTILITY/POWER METERS",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Utility Costs"
+ },
+ "2.8121": {
+  "description": "APPLY FOR TAX-FREE STATUS FOR ENERGY PURCHASES",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Fiscal"
+ },
+ "2.8122": {
+  "description": "USE UTILITY CONTROLLED POWER MANAGEMENT",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Fiscal"
+ },
+ "2.8123": {
+  "description": "PAY UTILITY BILLS ON TIME",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Fiscal"
+ },
+ "2.8124": {
+  "description": "HIRE ENERGY MANAGER",
+  "category": "Ancillary Costs",
+  "subcategory": "ADMINISTRATIVE",
+  "group": "Fiscal"
+ },
+ "2.8211": {
+  "description": "CONSOLIDATE FREIGHT SHIPMENTS AND/OR DELIVERIES",
+  "category": "Ancillary Costs",
+  "subcategory": "SHIPPING, DISTRIBUTION, AND TRANSPORTATION",
+  "group": "Shipping"
+ },
+ "2.8212": {
+  "description": "REDUCE DELIVERY SCHEDULES",
+  "category": "Ancillary Costs",
+  "subcategory": "SHIPPING, DISTRIBUTION, AND TRANSPORTATION",
+  "group": "Shipping"
+ },
+ "2.8221": {
+  "description": "CONSIDER INTERMEDIATE OR ECONOMY SIZE AUTOS / TRUCKS",
+  "category": "Ancillary Costs",
+  "subcategory": "SHIPPING, DISTRIBUTION, AND TRANSPORTATION",
+  "group": "Vehicles"
+ },
+ "2.8222": {
+  "description": "SIZE TRUCKS TO JOB",
+  "category": "Ancillary Costs",
+  "subcategory": "SHIPPING, DISTRIBUTION, AND TRANSPORTATION",
+  "group": "Vehicles"
+ },
+ "2.8223": {
+  "description": "ADD AIR SHIELDS TO TRUCKS TO INCREASE FUEL MILEAGE",
+  "category": "Ancillary Costs",
+  "subcategory": "SHIPPING, DISTRIBUTION, AND TRANSPORTATION",
+  "group": "Vehicles"
+ },
+ "2.8226": {
+  "description": "INCREASE EFFICIENCY OF TRUCKS",
+  "category": "Ancillary Costs",
+  "subcategory": "SHIPPING, DISTRIBUTION, AND TRANSPORTATION",
+  "group": "Vehicles"
+ },
+ "2.8227": {
+  "description": "ADJUST / MAINTAIN FORK LIFT TRUCKS FOR MOST EFFICIENT OPERATION",
+  "category": "Ancillary Costs",
+  "subcategory": "SHIPPING, DISTRIBUTION, AND TRANSPORTATION",
+  "group": "Vehicles"
+ },
+ "2.9111": {
+  "description": "USE SOLAR HEAT TO HEAT MAKE-UP AIR",
+  "category": "Alternative Energy Usage",
+  "subcategory": "GENERAL",
+  "group": "Solar"
+ },
+ "2.9112": {
+  "description": "USE SOLAR HEAT TO HEAT WATER",
+  "category": "Alternative Energy Usage",
+  "subcategory": "GENERAL",
+  "group": "Solar"
+ },
+ "2.9113": {
+  "description": "USE SOLAR HEAT FOR HEAT",
+  "category": "Alternative Energy Usage",
+  "subcategory": "GENERAL",
+  "group": "Solar"
+ },
+ "2.9114": {
+  "description": "USE SOLAR HEAT TO MAKE ELECTRICITY",
+  "category": "Alternative Energy Usage",
+  "subcategory": "GENERAL",
+  "group": "Solar"
+ },
+ "2.9121": {
+  "description": "INSTALL WIND POWERED ELECTRIC GENERATOR",
+  "category": "Alternative Energy Usage",
+  "subcategory": "GENERAL",
+  "group": "Wind Power"
+ },
+ "2.9131": {
+  "description": "INSTALL FUEL CELL TO UTILIZE WASTE HYDROGEN",
+  "category": "Alternative Energy Usage",
+  "subcategory": "GENERAL",
+  "group": "Hydrogen"
+ },
+ "2.9141": {
+  "description": "INSTALL ANAEROBIC DIGESTER",
+  "category": "Alternative Energy Usage",
+  "subcategory": "GENERAL",
+  "group": "Biofuels"
+ },
+ "3.1111": {
+  "description": "COVER INK CONTAINERS WHEN NOT IN USE",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Process Specific"
+ },
+ "3.1114": {
+  "description": "REUSE HIGH FERROUS METAL DUST AS RAW MATERIAL",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Process Specific"
+ },
+ "3.1121": {
+  "description": "USE MORE EFFICIENT ADHESIVE APPLICATORS",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Material Application"
+ },
+ "3.1131": {
+  "description": "USE MECHANICAL STRIPPING METHODS",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Stripping"
+ },
+ "3.1152": {
+  "description": "USE HIGH QUALITY SCRAP (LOW SULFUR) TO REDUCE HAZARDOUS SLUDGE GENERATION",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Desulfurization / Slag Management"
+ },
+ "3.1154": {
+  "description": "USE AN ALTERNATIVE DESULFURIZING AGENT TO ELIMINATE HAZARDOUS SLAG FORMATION",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Desulfurization / Slag Management"
+ },
+ "3.1161": {
+  "description": "ELIMINATE/REDUCE AN OPERATION",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Reduction / Elimination"
+ },
+ "3.1162": {
+  "description": "USE LESS WASTEFUL PACKAGING",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Reduction / Elimination"
+ },
+ "3.1163": {
+  "description": "USE PLASTIC PALLETS INSTEAD OF WOOD",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Reduction / Elimination"
+ },
+ "3.1171": {
+  "description": "CHANGE PRODUCT SPECS",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Product Specifications"
+ },
+ "3.1172": {
+  "description": "REVISE RAW MATERIAL SPECS",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Product Specifications"
+ },
+ "3.1175": {
+  "description": "USE A DIFFERENT OR RECYCLE RAW MATERIAL",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Product Specifications"
+ },
+ "3.1181": {
+  "description": "ELIMINATE A BY-PRODUCT",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "By-product Use"
+ },
+ "3.1182": {
+  "description": "MAKE A NEW BY-PRODUCT",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "By-product Use"
+ },
+ "3.1191": {
+  "description": "CHANGE PROCEDURES / EQUIPMENT / OPERATING CONDITIONS",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Miscellaneous"
+ },
+ "3.1192": {
+  "description": "REDUCE SCRAP PRODUCTION",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Miscellaneous"
+ },
+ "3.1193": {
+  "description": "CONVERT FROM BATCH OPERATION TO CONTINUOUS PROCESSING",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Miscellaneous"
+ },
+ "3.1194": {
+  "description": "USE AUTOMATIC FLOW CONTROL",
+  "category": "Operations",
+  "subcategory": "PROCEDURES",
+  "group": "Miscellaneous"
+ },
+ "3.1221": {
+  "description": "USE REACTIVE RINSING",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Rinsing Strategies"
+ },
+ "3.1222": {
+  "description": "REDUCE WATER USE WITH COUNTERCURRENT RINSING",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Rinsing Strategies"
+ },
+ "3.1223": {
+  "description": "USE FOG NOZZLES / SPRAY RINSING INSTEAD OF IMMERSION RINSING",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Rinsing Strategies"
+ },
+ "3.1227": {
+  "description": "USE COUNTERCURRENT RINSING TO REDUCE RINSE WATER VOLUME (GRAVURE)",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Rinsing Strategies"
+ },
+ "3.1241": {
+  "description": "SLOW INSERTION / WITHDRAWAL OF PARTS FROM DEGREASING TANK",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Dragout Reduction"
+ },
+ "3.1242": {
+  "description": "ALLOW DRAINAGE BEFORE WITHDRAWING OBJECT",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Dragout Reduction"
+ },
+ "3.1244": {
+  "description": "REDUCE SOLUTION DRAG-OUT TO PREVENT SOLUTION LOSS",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Dragout Reduction"
+ },
+ "3.1291": {
+  "description": "ELIMINATE PRACTICE OF MIXING WASTE STREAMS",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Miscellaneous"
+ },
+ "3.1293": {
+  "description": "SEPARATE TREATMENTS FOR EACH TYPE OF SOLUTION AND RECYCLE",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Miscellaneous"
+ },
+ "3.1294": {
+  "description": "SEGREGATE SPENT SOLVENTS AND REUSE IN SUBSEQUENT WASHINGS",
+  "category": "Operations",
+  "subcategory": "WASTE STREAM CONTAMINATION",
+  "group": "Miscellaneous"
+ },
+ "3.2111": {
+  "description": "INSTALL REDUNDANT EQUIPMENT TO AVOID LOSSES CAUSED BY EQUIPMENT FAILURE AND ROUTINE MAINTENANCE",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Fault Tolerance"
+ },
+ "3.2121": {
+  "description": "CONVERT TO ELECTROSTATIC POWDER COATING",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Painting Operations"
+ },
+ "3.2123": {
+  "description": "CONVERT TO HIGH VOLUME LOW PRESSURE (HVLP) PAINT GUNS",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Painting Operations"
+ },
+ "3.2124": {
+  "description": "CONVERT TO AIR ASSISTED / AIRLESS PAINT GUNS",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Painting Operations"
+ },
+ "3.2135": {
+  "description": "EXTEND SOLUTION LIFE WITH FILTERING OR CARBONATE FREEZING",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Process Specific Upgrades"
+ },
+ "3.2136": {
+  "description": "USE \"WASH-LESS\" PROCESSING EQUIPMENT",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Process Specific Upgrades"
+ },
+ "3.2141": {
+  "description": "USE CYLINDRICAL TANKS WITH HEIGHT TO DIAMETER RATIOS CLOSE TO ONE TO REDUCE WETTED SURFACE",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Tank Design"
+ },
+ "3.2142": {
+  "description": "USE TANKS WITH A CONICAL BOTTOM OUTLET SECTION TO REDUCE WASTE ASSOCIATED WITH THE INTERFACE OF TWO LIQUIDS",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Tank Design"
+ },
+ "3.2161": {
+  "description": "CLOSELY MONITOR CHEMICAL ADDITIONS TO INCREASE BATH LIFE",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "System Monitoring"
+ },
+ "3.2171": {
+  "description": "USE AN AUTOMATIC PLATE PROCESSOR",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Automation"
+ },
+ "3.2172": {
+  "description": "USE AUTOMATIC CLEANING EQUIPMENT",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Automation"
+ },
+ "3.2173": {
+  "description": "CONVERT TO ROBOTIC PAINTING",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Automation"
+ },
+ "3.2176": {
+  "description": "INCREASE USE OF AUTOMATION",
+  "category": "Equipment",
+  "subcategory": "GENERAL",
+  "group": "Automation"
+ },
+ "3.3111": {
+  "description": "ADJUST PH FOR NEUTRALIZATION",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Neutralization"
+ },
+ "3.3112": {
+  "description": "UTILIZE OXIDATION/REDUCTION FOR NEUTRALIZATION",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Neutralization"
+ },
+ "3.3113": {
+  "description": "USE OTHER METHODS FOR NEUTRALIZATION",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Neutralization"
+ },
+ "3.3121": {
+  "description": "USE SCREENING, MAGNETIC SEPARATION TO REMOVE CONTAMINANTS",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Removal of Contaminants"
+ },
+ "3.3122": {
+  "description": "USE FILTRATION, CENTRIFUGING TO REMOVE CONTAMINANTS",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Removal of Contaminants"
+ },
+ "3.3123": {
+  "description": "USE DECANTING, FLOTATION TO REMOVE CONTAMINANTS",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Removal of Contaminants"
+ },
+ "3.3125": {
+  "description": "USE DISTILLATION, EVAPORATION TO REMOVE CONTAMINANTS",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Removal of Contaminants"
+ },
+ "3.3126": {
+  "description": "USE ABSORPTION, EXTRACTION TO REMOVE CONTAMINANTS",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Removal of Contaminants"
+ },
+ "3.3127": {
+  "description": "USE ADSORPTION, ION EXCHANGE TO REMOVE CONTAMINANTS",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Removal of Contaminants"
+ },
+ "3.3128": {
+  "description": "UTILIZE OTHER METHODS TO REMOVE CONTAMINANTS",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Removal of Contaminants"
+ },
+ "3.3131": {
+  "description": "USE EVAPORATION TO CONCENTRATE MATERIAL",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Material Concentration"
+ },
+ "3.3132": {
+  "description": "USE REVERSE OSMOSIS TO CONCENTRATE MATERIAL",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Material Concentration"
+ },
+ "3.3133": {
+  "description": "USE OTHER WASTE CONCENTRATION METHODS",
+  "category": "Post Generation Treatment / Minimization",
+  "subcategory": "GENERAL",
+  "group": "Material Concentration"
+ },
+ "3.4111": {
+  "description": "USE CLOSED CYCLE PROCESS TO MINIMIZE WASTE WATER PRODUCTION",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Close Cycle Water Use"
+ },
+ "3.4112": {
+  "description": "RECOVERY METALS FROM RINSE WATER (EVAP., ION EXCHANGE, RO, ELECTROLYSIS, ELECTRODIALYSIS) AND REUSE RINSE WATER",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Close Cycle Water Use"
+ },
+ "3.4113": {
+  "description": "TREAT AND REUSE RINSE WATERS",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Close Cycle Water Use"
+ },
+ "3.4114": {
+  "description": "REPLACE CITY WATER WITH RECYCLED WATER VIA COOLING TOWER",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Close Cycle Water Use"
+ },
+ "3.4115": {
+  "description": "RECOVER AND REUSE COOLING WATER",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Close Cycle Water Use"
+ },
+ "3.4116": {
+  "description": "METER RECYCLED WATER (TO REDUCE SEWER CHARGES)",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Close Cycle Water Use"
+ },
+ "3.4131": {
+  "description": "MINIMIZE CONTAMINATION OF WATER BEFORE TREATMENT",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Water Quality"
+ },
+ "3.4132": {
+  "description": "USE DEIONIZED WATER IN UPSTREAM RINSE TANKS",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Water Quality"
+ },
+ "3.4133": {
+  "description": "CLEAN FOULING FROM WATER LINES REGULARLY",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Water Quality"
+ },
+ "3.4141": {
+  "description": "REPLACE THE CHLORINATION STAGE WITH AN OXYGEN OR OZONE STAGE",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Water Treatment"
+ },
+ "3.4144": {
+  "description": "PERFORM HIGH CONSISTENCY GAS PHASE CHLORINATION",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Water Treatment"
+ },
+ "3.4145": {
+  "description": "USE MAGNETIC TECHNOLOGY TO TREAT WATER",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Water Treatment"
+ },
+ "3.4146": {
+  "description": "CHANGE METHOD OF DEIONIZED WATER PRODUCTION",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Water Treatment"
+ },
+ "3.4151": {
+  "description": "MINIMIZE WATER USAGE",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.4152": {
+  "description": "CAREFULLY CONTROL WATER LEVEL IN MASS FINISHING EQUIPMENT",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.4153": {
+  "description": "USE COUNTERCURRENT RINSING TO REDUCE WASTE WATER",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.4154": {
+  "description": "ELIMINATE LEAKS IN WATER LINES AND VALVES",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.4155": {
+  "description": "SUB-METER / QUANTIFY WATER USE",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.4156": {
+  "description": "USE FLOW CONTROL VALVES ON EQUIPMENT TO OPTIMIZE WATER USE",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.4157": {
+  "description": "REPLACE WATER COOLING ON PROCESSES WITH AIR COOLING",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.4158": {
+  "description": "USE MINIMUM COOLING WATER TO BEARINGS",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.4159": {
+  "description": "REPLACE TREATED WATER WITH WELL / SURFACE WATER",
+  "category": "Water Use",
+  "subcategory": "GENERAL",
+  "group": "Reduction"
+ },
+ "3.5111": {
+  "description": "FILTER AND REUSE HYDRAULIC OIL",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Oil"
+ },
+ "3.5112": {
+  "description": "REPROCESS SPENT OILS ON SITE FOR RE-USE",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Oil"
+ },
+ "3.5113": {
+  "description": "SELL OIL TO RECYCLER",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Oil"
+ },
+ "3.5121": {
+  "description": "RECYCLE WASTE INK AND CLEANUP SOLVENT",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Ink"
+ },
+ "3.5131": {
+  "description": "RECYCLE WHITE WATER",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "White Water"
+ },
+ "3.5132": {
+  "description": "REUSE RICH WHITE WATER IN OTHER APPLICATIONS",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "White Water"
+ },
+ "3.5142": {
+  "description": "TREAT AND REUSE EQUIPMENT CLEANING SOLUTIONS",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Miscellaneous"
+ },
+ "3.5143": {
+  "description": "RETURN SPENT SOLUTIONS TO THE MANUFACTURER",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Miscellaneous"
+ },
+ "3.5144": {
+  "description": "RECYCLE SPENT TANNING SOLUTION",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Miscellaneous"
+ },
+ "3.5145": {
+  "description": "RECOVER AND REUSE SPENT ACID BATHS",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Miscellaneous"
+ },
+ "3.5146": {
+  "description": "UTILIZE A CENTRAL COOLANT SYSTEM FOR CLEANING AND REUSE OF METAL WORKING FLUID",
+  "category": "Recycling",
+  "subcategory": "LIQUID WASTE",
+  "group": "Miscellaneous"
+ },
+ "3.5211": {
+  "description": "REUSE SCRAP GLASS AS FEED STOCK",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "General"
+ },
+ "3.5212": {
+  "description": "REGRIND, REUSE, OR SELL SCRAP PLASTIC PARTS",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "General"
+ },
+ "3.5213": {
+  "description": "REUSE SCRAP PRINTED PAPER FOR MAKE-READY",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "General"
+ },
+ "3.5215": {
+  "description": "AVOID CONTAMINATION OF END PIECES AND REUSE AS FEED STOCK",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "General"
+ },
+ "3.5216": {
+  "description": "RECYCLE NON-FERROUS DUST",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "General"
+ },
+ "3.5217": {
+  "description": "REUSE / RECYCLE/ SELL PAPER PRODUCTS",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "General"
+ },
+ "3.5218": {
+  "description": "REUSE / RECYCLE/ SELL RUBBER PRODUCTS",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "General"
+ },
+ "3.5221": {
+  "description": "RECYCLE CASTING SAND",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "Sand"
+ },
+ "3.5222": {
+  "description": "USE SAND FOR OTHER PURPOSES (EG CONSTRUCTION FILL, COVER FOR MUNICIPAL LANDFILLS)",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "Sand"
+ },
+ "3.5241": {
+  "description": "SELL USED PLATES TO AN ALUMINUM RECYCLER",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "Metals"
+ },
+ "3.5242": {
+  "description": "RECOVER METALS FROM SPENT SOLUTIONS AND RECYCLE",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "Metals"
+ },
+ "3.5244": {
+  "description": "RECOVER METALS FROM CASTING SAND",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "Metals"
+ },
+ "3.5248": {
+  "description": "SEPARATE AND RECYCLE SCRAP METAL TO FOUNDRY OR FOR SALE",
+  "category": "Recycling",
+  "subcategory": "SOLID WASTE",
+  "group": "Metals"
+ },
+ "3.5311": {
+  "description": "RECOVER AND REUSE WASTE MATERIAL",
+  "category": "Recycling",
+  "subcategory": "OTHER MATERIALS",
+  "group": "General"
+ },
+ "3.5313": {
+  "description": "INCREASE AMOUNT OF WASTE RECOVERED FOR RESALE",
+  "category": "Recycling",
+  "subcategory": "OTHER MATERIALS",
+  "group": "General"
+ },
+ "3.5314": {
+  "description": "USE IN-PROCESS RECYCLING WHENEVER POSSIBLE",
+  "category": "Recycling",
+  "subcategory": "OTHER MATERIALS",
+  "group": "General"
+ },
+ "3.5315": {
+  "description": "LEASE / PURCHASE BALER; SELL CARDBOARD TO RECYCLER",
+  "category": "Recycling",
+  "subcategory": "OTHER MATERIALS",
+  "group": "General"
+ },
+ "3.5316": {
+  "description": "CONTRACT A WOOD PALLET RECYCLING COMPANY",
+  "category": "Recycling",
+  "subcategory": "OTHER MATERIALS",
+  "group": "General"
+ },
+ "3.5317": {
+  "description": "SELL / OFFER BY-PRODUCT AS ANIMAL FEED",
+  "category": "Recycling",
+  "subcategory": "OTHER MATERIALS",
+  "group": "General"
+ },
+ "3.5318": {
+  "description": "RECYCLE FLUORESCENT LAMPS",
+  "category": "Recycling",
+  "subcategory": "OTHER MATERIALS",
+  "group": "General"
+ },
+ "3.6111": {
+  "description": "USE ALTERNATIVE FLOCCULENT TO MINIMIZE SLUDGE VOLUME",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Sludge Maintenance"
+ },
+ "3.6112": {
+  "description": "USE FILTER AND DRYING OVEN TO REDUCE SLUDGE VOLUME",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Sludge Maintenance"
+ },
+ "3.6113": {
+  "description": "REMOVE SLUDGE FROM TANKS ON A REGULAR BASIS",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Sludge Maintenance"
+ },
+ "3.6114": {
+  "description": "USE PRECIPITATING AGENTS IN WASTEWATER TREATMENT THAT PRODUCE THE LEAST QUANTITY OF WASTE",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Sludge Maintenance"
+ },
+ "3.6121": {
+  "description": "BURN WASTE PAPER FOR HEAT",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Combustion of Waste Products"
+ },
+ "3.6122": {
+  "description": "INSTALL SOLID WASTE INCINERATOR FOR HEAT",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Combustion of Waste Products"
+ },
+ "3.6123": {
+  "description": "BURN WOOD BY-PRODUCTS FOR HEAT",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Combustion of Waste Products"
+ },
+ "3.6124": {
+  "description": "BURN WASTE OIL FOR HEAT",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Combustion of Waste Products"
+ },
+ "3.6125": {
+  "description": "SELL COMBUSTIBLE WASTE",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Combustion of Waste Products"
+ },
+ "3.6126": {
+  "description": "DIRECT WASTE GASSES TO BOILER COMBUSTION AIR",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Combustion of Waste Products"
+ },
+ "3.6192": {
+  "description": "USE A LESS EXPENSIVE METHOD OF WASTE REMOVAL",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Miscellaneous"
+ },
+ "3.6193": {
+  "description": "INSTALL EQUIPMENT (E.G. COMPACTOR) TO REDUCE DISPOSAL COSTS",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Miscellaneous"
+ },
+ "3.6194": {
+  "description": "SHIP HYDRAULIC OIL TO SECONDARY FUEL PROGRAM",
+  "category": "Waste Disposal",
+  "subcategory": "GENERAL",
+  "group": "Miscellaneous"
+ },
+ "3.7112": {
+  "description": "USE SQUEEGEES, MOPS, AND VACUUMS FOR FLOOR CLEANING",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Mechanical Cleaning"
+ },
+ "3.7115": {
+  "description": "CLEAN LINES WITH “PIGS\" INSTEAD OF SOLVENTS / SOLUTIONS",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Mechanical Cleaning"
+ },
+ "3.7121": {
+  "description": "IMPROVE HANDLING PRACTICES",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Reduction of Cleaning"
+ },
+ "3.7122": {
+  "description": "MAXIMIZE PRODUCTION RUNS TO REDUCE CLEANING",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Reduction of Cleaning"
+ },
+ "3.7123": {
+  "description": "USE CONTINUOUS PROCESSING",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Reduction of Cleaning"
+ },
+ "3.7124": {
+  "description": "INSTALL DEDICATED MIXING EQUIPMENT TO OPTIMIZE REUSE OF USED RINSEATE AND TO PRECLUDE THE NEED FOR INTER-RUN CLEANING",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Reduction of Cleaning"
+ },
+ "3.7131": {
+  "description": "USE A RAG RECYCLE SERVICE",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Rag Use"
+ },
+ "3.7132": {
+  "description": "REUSE RAGS UNTIL COMPLETELY SOILED",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Rag Use"
+ },
+ "3.7134": {
+  "description": "WASH AND REUSE RAGS ON-SITE",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Rag Use"
+ },
+ "3.7135": {
+  "description": "MINIMIZE USE OF RAGS THROUGH WORKER TRAINING",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Rag Use"
+ },
+ "3.7137": {
+  "description": "REPLACE CLOTH RAGS WITH PAPER TOWELS",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Rag Use"
+ },
+ "3.7141": {
+  "description": "IMPROVE CLEANING EFFICIENCY BY MAINTAINING CLEANING SYSTEM",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Preventive Maintenance"
+ },
+ "3.7142": {
+  "description": "USE CLEAN IN PLACE (CIP) SYSTEMS",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Preventive Maintenance"
+ },
+ "3.7143": {
+  "description": "CLEAN EQUIPMENT IMMEDIATELY AFTER USE",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Preventive Maintenance"
+ },
+ "3.7191": {
+  "description": "USE WATER BASED SPRAY ABRASIVES INSTEAD OF BAR ABRASIVES",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Miscellaneous"
+ },
+ "3.7193": {
+  "description": "USE HIGH PRESSURE WASH SYSTEMS",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Miscellaneous"
+ },
+ "3.7195": {
+  "description": "USE TEFLON LINED TANKS",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Miscellaneous"
+ },
+ "3.7196": {
+  "description": "USE REUSABLE FILTERS",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Miscellaneous"
+ },
+ "3.7197": {
+  "description": "USE ULTRASONIC CLEANING",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Miscellaneous"
+ },
+ "3.7198": {
+  "description": "REDUCE / ELIMINATE USE OF DISPOSABLE PRODUCT",
+  "category": "Maintenance",
+  "subcategory": "CLEANING / DEGREASING",
+  "group": "Miscellaneous"
+ },
+ "3.7211": {
+  "description": "MODIFY MATERIAL APPLICATION METHODS",
+  "category": "Maintenance",
+  "subcategory": "SPILLAGE",
+  "group": "Operations"
+ },
+ "3.7212": {
+  "description": "IMPROVED MATERIAL HANDLING (MIXING AND TRANSFER)",
+  "category": "Maintenance",
+  "subcategory": "SPILLAGE",
+  "group": "Operations"
+ },
+ "3.7214": {
+  "description": "REDUCE OR ELIMINATE WASTE",
+  "category": "Maintenance",
+  "subcategory": "SPILLAGE",
+  "group": "Operations"
+ },
+ "3.7221": {
+  "description": "IMPROVE PROCESS CONTROL TO PREVENT SPILLS OF MATERIAL",
+  "category": "Maintenance",
+  "subcategory": "SPILLAGE",
+  "group": "Hardware"
+ },
+ "3.7222": {
+  "description": "MINIMIZE OVERFLOWS BY INSTALLING LEVEL CONTROLS",
+  "category": "Maintenance",
+  "subcategory": "SPILLAGE",
+  "group": "Hardware"
+ },
+ "3.7223": {
+  "description": "INSTALL SHROUDING ON MACHINES TO PREVENT SPLASHING",
+  "category": "Maintenance",
+  "subcategory": "SPILLAGE",
+  "group": "Hardware"
+ },
+ "3.7224": {
+  "description": "USE PUMPS AND PIPING TO DECREASE THE FREQUENCY OF SPILLAGE DURING MATERIAL TRANSFER",
+  "category": "Maintenance",
+  "subcategory": "SPILLAGE",
+  "group": "Hardware"
+ },
+ "3.7311": {
+  "description": "MAINTAIN MACHINES WITH TO REDUCE LEAKS",
+  "category": "Maintenance",
+  "subcategory": "OTHER",
+  "group": "Leak Reduction"
+ },
+ "3.7312": {
+  "description": "IMPLEMENT A REGULAR MAINTENANCE PROGRAM TO REDUCE EMISSIONS FROM LEAKY VALVES AND PIPE FITTINGS",
+  "category": "Maintenance",
+  "subcategory": "OTHER",
+  "group": "Leak Reduction"
+ },
+ "3.7313": {
+  "description": "ELIMINATE OXYGEN LOSS",
+  "category": "Maintenance",
+  "subcategory": "OTHER",
+  "group": "Leak Reduction"
+ },
+ "3.7391": {
+  "description": "IMPLEMENT A MAINTENANCE PROGRAM TO KEEP RACKS AND TANKS FREE OF RUST, CRACKS, OR CORROSION",
+  "category": "Maintenance",
+  "subcategory": "OTHER",
+  "group": "Miscellaneous"
+ },
+ "3.7392": {
+  "description": "APPLY A PROTECTIVE COATING TO RACKS AND TANKS",
+  "category": "Maintenance",
+  "subcategory": "OTHER",
+  "group": "Miscellaneous"
+ },
+ "3.7393": {
+  "description": "IMPLEMENT A MACHINE AND COOLANT SUMP CLEANING PROGRAM TO MINIMIZE COOLANT CONTAMINATION",
+  "category": "Maintenance",
+  "subcategory": "OTHER",
+  "group": "Miscellaneous"
+ },
+ "3.8113": {
+  "description": "PREVENT EXCESSIVE SOLVENT USAGE (OPERATOR TRAINING)",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Use Reduction"
+ },
+ "3.8121": {
+  "description": "COVER CONTAINERS TO MINIMIZE EVAPORATIVE LOSSES",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Emission Reduction"
+ },
+ "3.8122": {
+  "description": "USE TIGHT-FITTING LIDS ON MATERIAL CONTAINERS TO REDUCE VOC EMISSIONS USE TIGHT FITTING LIDS ON MATERIAL CONTAINERS TO REDUCE VOC EMISSION",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Emission Reduction"
+ },
+ "3.8124": {
+  "description": "INSTALL FLOATING COVERS ON TANKS OF VOLATILE MATERIALS TO REDUCE EVAPORATION",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Emission Reduction"
+ },
+ "3.8125": {
+  "description": "REMOVE ROLLERS FROM THE MACHINES AND CLEAN IN A CLOSED SOLVENT CLEANER",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Emission Reduction"
+ },
+ "3.8126": {
+  "description": "USE FLUE GAS RECUPERATION TO REDUCE VOC",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Emission Reduction"
+ },
+ "3.8131": {
+  "description": "USE WATER-BASED ADHESIVES",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Material Replacement"
+ },
+ "3.8132": {
+  "description": "USE LESS TOXIC AND VOLATILE SOLVENT SUBSTITUTES",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Material Replacement"
+ },
+ "3.8133": {
+  "description": "CONVERT TO AQUEOUS CLEANING",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Material Replacement"
+ },
+ "3.8134": {
+  "description": "USE WATER-BASED CUTTING FLUIDS TO ELIMINATE NEED FOR SOLVENT CLEANING",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Material Replacement"
+ },
+ "3.8135": {
+  "description": "USE LOW VOC OR WATER BASED PAINT",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Material Replacement"
+ },
+ "3.8136": {
+  "description": "SWITCH TO A SOLVENT THAT CAN BE CLEANED AND REUSED",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Material Replacement"
+ },
+ "3.8137": {
+  "description": "USE SOY OR WATER-BASED INKS",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Material Replacement"
+ },
+ "3.8141": {
+  "description": "REGENERATE CLEANING SOLVENT ON-SITE AND REUSE",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Solvent Recovery"
+ },
+ "3.8142": {
+  "description": "DISTILL CONTAMINATED SOLVENTS FOR REUSE",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Solvent Recovery"
+ },
+ "3.8143": {
+  "description": "RECYCLE CLEANING SOLVENT AND REUSE",
+  "category": "Raw Materials",
+  "subcategory": "SOLVENTS",
+  "group": "Solvent Recovery"
+ },
+ "3.8211": {
+  "description": "CONVERT TO AQUEOUS CLEANING SYSTEM",
+  "category": "Raw Materials",
+  "subcategory": "OTHER SOLUTIONS",
+  "group": "Water-Based Substitutes"
+ },
+ "3.8214": {
+  "description": "USE WATER-BASED DEVELOPERS AND FINISHERS",
+  "category": "Raw Materials",
+  "subcategory": "OTHER SOLUTIONS",
+  "group": "Water-Based Substitutes"
+ },
+ "3.8221": {
+  "description": "USE ALTERNATIVES FOR ACIDS / ALKALINE (WATER, STEAM, ABRASIVE)",
+  "category": "Raw Materials",
+  "subcategory": "OTHER SOLUTIONS",
+  "group": "Other Substitutes"
+ },
+ "3.8224": {
+  "description": "CONVERT TO LESS TOXIC HYDROCARBON CLEANERS",
+  "category": "Raw Materials",
+  "subcategory": "OTHER SOLUTIONS",
+  "group": "Other Substitutes"
+ },
+ "3.8225": {
+  "description": "REPLACE HEXAVALENT CHROMIUM SOLUTIONS WITH TRIVALENT SOLUTIONS",
+  "category": "Raw Materials",
+  "subcategory": "OTHER SOLUTIONS",
+  "group": "Other Substitutes"
+ },
+ "3.8228": {
+  "description": "REPLACE HEAVY METAL REAGENTS WITH NON-HAZARDOUS REAGENTS",
+  "category": "Raw Materials",
+  "subcategory": "OTHER SOLUTIONS",
+  "group": "Other Substitutes"
+ },
+ "3.8312": {
+  "description": "USE BUILDING MATERIALS WHICH REQUIRE LESS ENERGY TO PRODUCE",
+  "category": "Raw Materials",
+  "subcategory": "SOLIDS",
+  "group": "General"
+ },
+ "3.8314": {
+  "description": "PURCHASE HIGH MATERIALS IN RETURNABLE BULK CONTAINERS",
+  "category": "Raw Materials",
+  "subcategory": "SOLIDS",
+  "group": "General"
+ }
+}

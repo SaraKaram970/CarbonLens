@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-06T14:48:11+00:00",
+  "split": "test",
+  "results": {
+    "popularity_baseline": {
+      "examples": 84,
+      "k": 5,
+      "valid_output_rate": 1.0,
+      "p@5": 0.3381,
+      "r@5": 0.3188,
+      "f1@5": 0.3163,
+      "p_sub@5": 0.7262,
+      "r_sub@5": 0.5493,
+      "f1_sub@5": 0.6042
+    },
+    "similar_plants_knn": {
+      "examples": 84,
+      "k": 5,
+      "valid_output_rate": 1.0,
+      "p@5": 0.381,
+      "r@5": 0.3496,
+      "f1@5": 0.3536,
+      "p_sub@5": 0.6327,
+      "r_sub@5": 0.5926,
+      "f1_sub@5": 0.5882
+    }
+  }
+}

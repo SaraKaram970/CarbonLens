@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CarbonLens generated state
+data/processed/agent_memory.sqlite
+data/processed/knowledge/
+# LibreOffice lock files
+.~lock.*#
