@@ -1,0 +1,39 @@
+name,publisher,identifier,vintage,access_date,url,doi,licence,contribution
+Eurostat complete energy balances,Eurostat,nrg_bal_c,2023 annual balance,2026-08-15,https://ec.europa.eu/eurostat/databrowser/product/view/nrg_bal_c,,EU open data (CC BY 4.0 equivalent),national industrial branch totals per carrier; non-energy use; refinery own-use
+Eurostat oil balance,Eurostat,nrg_cb_oil,2023,2026-08-15,https://ec.europa.eu/eurostat/databrowser/product/view/nrg_cb_oil,,EU open data,refinery crude intake anchor
+Eurostat regional GVA,Eurostat,nama_10r_3gva,latest annual,2026-08-15,https://ec.europa.eu/eurostat/databrowser/product/view/nama_10r_3gva,,EU open data,tier-C diffusion shape
+Eurostat regional population,Eurostat,demo_r_pjanaggr3,latest annual,2026-08-15,https://ec.europa.eu/eurostat/databrowser/product/view/demo_r_pjanaggr3,,EU open data,fallback diffusion shape
+Eurostat regional SBS employment,Eurostat,sbs_r_nuts06_r2,to 2020 (frozen),2026-08-15,https://ec.europa.eu/eurostat/databrowser/product/view/sbs_r_nuts06_r2,,EU open data,NACE C20-C21 employment for the chemicals residual
+Eurostat production index,Eurostat,sts_inpr_a,annual,2026-08-15,https://ec.europa.eu/eurostat/databrowser/product/view/sts_inpr_a,,EU open data,anchor escalation to the base year
+PRODCOM,Eurostat,DS-059358 / DS-059359,2023,2026-08-15,https://ec.europa.eu/eurostat/web/prodcom,,EU open data,olefin and aromatic slates; methanol; merchant oxygen anchors; lime validation reference (QA)
+EUTL (EU ETS transaction log),European Commission / euets.info,eutl_2024.zip,compliance years 2019-2023,2026-08-15,https://euets.info,,CC BY 4.0,register backbone; verified CO2; activity codes
+UK ETS registry,UK Government,compliance report,2026 release (2021 onward),2026-08-15,https://www.gov.uk/government/publications/uk-ets-compliance,,Open Government Licence v3 (TBC),United Kingdom register backbone
+E-PRTR / Industrial Emissions Portal,European Environment Agency,CO2-to-air extract,2007-2024,2026-08-15,https://industry.eea.europa.eu,,EEA standard re-use policy,reported and biogenic CO2
+Climate TRACE,Climate TRACE coalition,API v6,accessed live,2026-08-15,https://climatetrace.org,,CC BY 4.0,coordinates; fallback activity
+GEM Global Iron and Steel Tracker,Global Energy Monitor,GIST,June 2026 V1,2026-07-14,https://globalenergymonitor.org/projects/global-steel-plant-tracker/,,CC BY 4.0,capacity; route; reported production
+GEM Global Cement and Concrete Tracker,Global Energy Monitor,GCCT,July 2025 V1,2026-07-14,https://globalenergymonitor.org,,CC BY 4.0,capacity; kiln type
+GEM Global Chemicals Inventory,Global Energy Monitor,GCI,November 2025 V1,2026-07-14,https://globalenergymonitor.org,,CC BY 4.0,product tags
+SFI Global Ethylene Production Database,CGFI / Spatial Finance Initiative,Zenodo 17866398,December 2025,2026-07-14,https://zenodo.org/records/17866398,10.5281/zenodo.17866398,CC BY 4.0,cracker capacity and feedstock
+SFI Global Pulp and Paper Mill Database,CGFI / Spatial Finance Initiative,,July 2025 v1,2026-07-14,https://zenodo.org,,CC BY 4.0,grade-aware paper mills
+Light Metal Age plant directories,Light Metal Age,,compiled 2025-01-05,2026-07-14,https://www.lightmetalage.com/resources-section/primary-producers/,,"Permission granted 2026-09-12 by R. P. Pawlek, compiler of the directories, on behalf of Light Metal Age: free publication of the derived subset used here; cite Light Metal Age as the source of plant identity and process",aluminium plant identity and process
+Concawe refineries map,Concawe,,per-year 2019-2024,2026-07-14,https://www.concawe.eu/refineries-map/,,permission requested 2026-08-17,refinery identity; capacity; per-year status
+Hotmaps industrial sites,Hotmaps project,,2014 vintage,2026-08-15,https://gitlab.com/hotmaps/industrial_sites,,CC BY 4.0,coordinates; excess-heat cross-check
+GISCO NUTS geometries,Eurostat GISCO,nuts_rg_20M_2021,2021 release 20M,2026-08-15,https://ec.europa.eu/eurostat/web/gisco,,EU open data (with attribution),regional geometries
+JRC-IDEES,European Commission JRC,JRC-IDEES-2021 / -2023 v1,2021 / 2023,2026-08-15,https://joint-research-centre.ec.europa.eu/scientific-tools-databases/jrc-idees_en,10.2905/JRC-IDEES,CC BY 4.0,validation only - never a build input
+worldsteel World Steel in Figures,World Steel Association,,2024 edition,2026-07-14,https://worldsteel.org,,Permission granted 2026-09-07: quote with acknowledgement 'Source: World Steel Association'; data not to be changed or misrepresented,crude steel national anchor
+CEMBUREAU Activity Report,CEMBUREAU,,latest edition,2026-07-14,https://cembureau.eu,,attribution to confirm,cement national anchor
+CEPI Key Statistics,CEPI,,latest edition,2026-07-14,https://www.cepi.org,,attribution to confirm,paper and board national anchor
+Glass Alliance Europe statistics,Glass Alliance Europe,,latest edition,2026-07-14,https://www.glassallianceeurope.eu,,attribution to confirm,glass national anchor
+EuLA / European Lime Association,EuLA,,latest edition,2026-07-14,https://www.eula.eu,,attribution to confirm,lime national anchor
+European Aluminium statistics,European Aluminium,,latest edition,2026-07-14,https://european-aluminium.eu,,attribution to confirm,aluminium national anchor
+Fertilizers Europe statistics,Fertilizers Europe,,latest edition,2026-07-14,https://www.fertilizerseurope.com,,attribution to confirm,ammonia national anchor
+Euro Chlor register,Euro Chlor,,2024-2025,2026-07-14,https://www.eurochlor.org,,attribution to confirm,chlor-alkali plants and run rate
+Petrochemicals Europe cracker list,Petrochemicals Europe,,2021,2026-07-14,https://www.petrochemistry.eu,,attribution to confirm,steam-cracker fleet
+USGS Minerals Yearbook / ERT,USGS,,annual,2026-08-15,https://www.usgs.gov/centers/national-minerals-information-center,,US public domain,non-ferrous; cement; ammonia anchors
+FAOSTAT Forestry,FAO,,2015-2024,2026-08-15,https://www.fao.org/faostat,,CC BY 4.0,paper anchor
+DUKES,UK Government BEIS/DESNZ,,annual,2026-08-15,https://www.gov.uk/government/collections/digest-of-uk-energy-statistics-dukes,,Open Government Licence v3,UK refinery intake
+Energy Consumption in the UK (ECUK),DESNZ (UK),ECUK 2025 Table C2,2023 (2025 edition),2026-09-07,https://www.gov.uk/government/statistics/energy-consumption-in-the-uk-2025,,Open Government Licence v3.0,UK national industrial branch totals per carrier (Eurostat publishes none post-Brexit)
+Energieverbrauch in der Industrie und im Dienstleistungssektor (ENSTAT),Swiss Federal Office of Energy (BFE/OFEN),ENSTAT data tables 1999-2023,2023,2026-09-07,https://pubdb.bfe.admin.ch/de/publication/download/8788,,"Permission granted 2026-09-08 (publicly available official statistics); required citation: 'Swiss Federal Office of Energy SFOE, Energy consumption in industry and the services sector, 2023, https://pubdb.bfe.admin.ch/de/publication/download/11817'","Swiss national industrial branch totals per carrier (Eurostat does not cover CH); note per BFE: wood and district heat are reported but not extrapolated, so the CH biomass and heat anchors are lower bounds"
+Regional GVA (balanced) by industry: local authorities by ITL1 region,ONS (UK),Table 3 current prices,2023,2026-09-07,https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/regionalgrossvalueaddedbalancedbyindustrylocalauthoritiesbyitl1region,,Open Government Licence v3.0,UK NUTS-2 diffusion shape (Eurostat regional tables exclude the UK)
+Local Authority Districts boundaries December 2023,ONS Open Geography Portal,LAD23CD,2023,2026-09-07,https://geoportal.statistics.gov.uk/,,Open Government Licence v3.0,geography used to map UK local-authority GVA onto NUTS-2
+Subnational electricity consumption statistics,DESNZ (UK),2005-2024 local authority table,2023,2026-09-07,https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics,,Open Government Licence v3.0,independent spatial validation only; not an input

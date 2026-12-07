@@ -2,3 +2,24 @@ streamlit
 pandas
 pydantic
 python-dotenv
+
+# document ingestion
+openpyxl
+xlrd
+pdfplumber
+pypdfium2
+python-docx
+pillow
+# OCR for scanned PDFs and images (also needs the Tesseract binary installed on the system)
+pytesseract
+
+# knowledge base, baselines
+scikit-learn
+numpy
+
+# fine-tuning provider (Google Vertex AI / Gemini)
+google-genai>=3.7
+google-cloud-storage
+
+# tests
+pytest

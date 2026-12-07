@@ -1,0 +1,6 @@
+{
+  "_source_status": "ASSUMPTION - deliberately wide order-of-magnitude screens for iron & steel plants, meant to catch unit mix-ups (kWh vs MWh, kg vs t, Nm3 vs thousand m3), not to judge performance. Replace with documented benchmarks before relying on them.",
+  "electricity_mwh_per_t": {"min": 0.01, "max": 3.0},
+  "natural_gas_m3_per_t": {"min": 0.5, "max": 1000.0},
+  "production_t": {"min": 100, "max": 60000000}
+}
